@@ -1,10 +1,6 @@
 # BuildCraft Wiki
 
-In your quest to build the most magnificent base imaginable it is often useful to know what all the tools and machines are at your disposal.
-
-This book contains a lot of information related to the BuildCraft mod.
-
-This wiki is generated from BuildCraft's in-game Guide Book (162 entries). Browse by category in the sidebar, or jump in below.
+This Wiki directly mirrors the content within the mod's own in-game guide book. You can find the contents of the book for the 26.1.x builds here: https://github.com/legoj15/BuildCraft/tree/26.1.x/src/main/resources/assets/buildcraftunofficial/compat/buildcraft/guide
 
 ## Sections
 
