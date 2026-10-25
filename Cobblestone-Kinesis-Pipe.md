@@ -1,18 +1,16 @@
 # Cobblestone Kinesis Pipe
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/cobblestone_power.png" width="64" height="64" align="right" alt="Cobblestone Kinesis Pipe">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/cobblestone_power.png" width="64" height="64" align="right" alt="Cobblestone Kinesis Pipe">
 
 A Cobblestone Kinesis Pipe carries MJ power onward through a network at a low transfer rate.
 
 **Recipe**
 
-**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/cobblestone_item.png" width="24" height="24" alt="Cobblestone Transport Pipe" title="Cobblestone Transport Pipe"> [[Cobblestone Transport Pipe]] + _Redstone Dusts_ (any)
+**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/cobblestone_item.png" width="24" height="24" alt="Cobblestone Transport Pipe" title="Cobblestone Transport Pipe"> [[Cobblestone Transport Pipe]] + _Redstone Dusts_ (any)
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/cobblestone_power.png" width="40" height="40" alt="Cobblestone Kinesis Pipe" title="Cobblestone Kinesis Pipe"> **Cobblestone Kinesis Pipe**
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/cobblestone_power.png" width="40" height="40" alt="Cobblestone Kinesis Pipe" title="Cobblestone Kinesis Pipe"> **Cobblestone Kinesis Pipe**
 
-**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/cobblestone_rf.png" width="24" height="24" alt="Cobblestone FE Pipe" title="Cobblestone FE Pipe"> [[Cobblestone FE Pipe]]
-
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/cobblestone_power.png" width="40" height="40" alt="Cobblestone Kinesis Pipe" title="Cobblestone Kinesis Pipe"> **Cobblestone Kinesis Pipe**
+_Recipe (buildcraftunofficial:hidden_shapeless) → <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/cobblestone_power.png" width="40" height="40" alt="Cobblestone Kinesis Pipe" title="Cobblestone Kinesis Pipe"> **Cobblestone Kinesis Pipe**_
 
 ## Pipe Mechanics
 
@@ -26,4 +24,4 @@ Pipe Plugs, or painting pipes a different colour, can also stop pipes connecting
 
 **Usages**
 
-**Used to craft:** [[Cobblestone FE Pipe]]
+**Used to craft:** [[Cobblestone Transport Pipe]], [[Cobblestone FE Pipe]]

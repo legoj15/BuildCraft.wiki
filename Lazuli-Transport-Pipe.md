@@ -1,6 +1,6 @@
 # Lazuli Transport Pipe
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/lapis_item_white.png" width="64" height="64" align="right" alt="Lazuli Transport Pipe">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/lapis_item_white.png" width="64" height="64" align="right" alt="Lazuli Transport Pipe">
 
 A Lazuli Transport Pipe is used to paint items and transport them to connected pipes/inventories.
 
@@ -10,7 +10,7 @@ A Lazuli Transport Pipe is used to paint items and transport them to connected p
 <tr><td align="center" width="40" height="40"><sub>Lapis Block</sub></td><td align="center" width="40" height="40"><sub>Colorless Glass Blocks</sub></td><td align="center" width="40" height="40"><sub>Lapis Block</sub></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/lapis_item_white.png" width="40" height="40" alt="Lazuli Transport Pipe" title="Lazuli Transport Pipe"> **Lazuli Transport Pipe** ×8
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/lapis_item_white.png" width="40" height="40" alt="Lazuli Transport Pipe" title="Lazuli Transport Pipe"> **Lazuli Transport Pipe** ×8
 
 <sub>Ingredients: [Lapis Block](https://minecraft.wiki/w/Lapis_Block) · _Colorless Glass Blocks_ (any)</sub>
 

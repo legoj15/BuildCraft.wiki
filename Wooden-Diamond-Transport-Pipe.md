@@ -1,6 +1,6 @@
 # Wooden Diamond Transport Pipe
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_wood_item_clear.png" width="64" height="64" align="right" alt="Wooden Diamond Transport Pipe">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_wood_item_clear.png" width="64" height="64" align="right" alt="Wooden Diamond Transport Pipe">
 
 A Wooden Diamond Transport Pipe is used to extract selected items determined by its filter from an inventory when given power.
 
@@ -10,9 +10,13 @@ A Wooden Diamond Transport Pipe is used to extract selected items determined by 
 <tr><td align="center" width="40" height="40"><sub>Planks</sub></td><td align="center" width="40" height="40"><sub>Colorless Glass Blocks</sub></td><td align="center" width="40" height="40"><sub>Diamond Gems</sub></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_wood_item_clear.png" width="40" height="40" alt="Wooden Diamond Transport Pipe" title="Wooden Diamond Transport Pipe"> **Wooden Diamond Transport Pipe** ×8
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_wood_item_clear.png" width="40" height="40" alt="Wooden Diamond Transport Pipe" title="Wooden Diamond Transport Pipe"> **Wooden Diamond Transport Pipe** ×8
 
 <sub>Ingredients: _Planks_ (any) · _Colorless Glass Blocks_ (any) · _Diamond Gems_ (any)</sub>
+
+_Recipe (buildcraftunofficial:hidden_shapeless) → <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_wood_item_clear.png" width="40" height="40" alt="Wooden Diamond Transport Pipe" title="Wooden Diamond Transport Pipe"> **Wooden Diamond Transport Pipe**_
+
+_Recipe (buildcraftunofficial:hidden_shapeless) → <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_wood_item_clear.png" width="40" height="40" alt="Wooden Diamond Transport Pipe" title="Wooden Diamond Transport Pipe"> **Wooden Diamond Transport Pipe**_
 
 ## Pipe Mechanics
 
@@ -28,9 +32,9 @@ Using Pipe Plugs or painting pipes a different colour can stop pipes connecting.
 
 Opening up the Wooden Diamond Transport Pipe GUI will allow you to setup a filter.
 Placing items you want in the slots will allow you to filter what it extracts.
-You can use the Whitelist, Blacklist or Round Robin options to change what your filter does:
-Whitelist: Only the items selected will be extracted.
-Blacklist: Any items other than the items selected will be extracted.
+You can use the Allowlist, Blocklist or Round Robin options to change what your filter does:
+Allowlist: Only the items selected will be extracted.
+Blocklist: Any items other than the items selected will be extracted.
 Round robin: Extracts the items in the exact order selected in the above filter slots (from left to right)
 
 A List can be used in a filtering slots to give you expanded filtering options.
@@ -39,7 +43,7 @@ A List can be used in a filtering slots to give you expanded filtering options.
 ## Powering
 
 It can receive power from any MJ power source such as: an engine, a power adaptor, or a pipe pulsar.
-
+[[Redstone Engine]]
 [[Pipe Power Adaptor]]
 [[Pipe Pulsar]] 
 For each pulse of power it receives, it will extract items from the adjacent inventory.

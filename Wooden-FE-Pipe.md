@@ -1,14 +1,14 @@
 # Wooden FE Pipe
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/wood_rf_clear.png" width="64" height="64" align="right" alt="Wooden FE Pipe">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/wood_rf_clear.png" width="64" height="64" align="right" alt="Wooden FE Pipe">
 
 A Wooden FE Pipe draws Forge Energy out of an adjacent source and feeds it into a network of FE Pipes.
 
 **Recipe**
 
-**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/wood_power_clear.png" width="24" height="24" alt="Wooden Kinesis Pipe" title="Wooden Kinesis Pipe"> [[Wooden Kinesis Pipe]] + _Redstone Dusts_ (any)
+**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/wood_power_clear.png" width="24" height="24" alt="Wooden Kinesis Pipe" title="Wooden Kinesis Pipe"> [[Wooden Kinesis Pipe]] + _Redstone Dusts_ (any)
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/wood_rf_clear.png" width="40" height="40" alt="Wooden FE Pipe" title="Wooden FE Pipe"> **Wooden FE Pipe**
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/wood_rf_clear.png" width="40" height="40" alt="Wooden FE Pipe" title="Wooden FE Pipe"> **Wooden FE Pipe**
 
 ## Pipe Mechanics
 

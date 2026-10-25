@@ -1,14 +1,14 @@
 # Emzuli Transport Pipe
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/emzuli_item_clear.png" width="64" height="64" align="right" alt="Emzuli Transport Pipe">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/emzuli_item_clear.png" width="64" height="64" align="right" alt="Emzuli Transport Pipe">
 
 A Emzuli Transport Pipe is gate controlled pipe used to extract selected items determined by its filter from an inventory when given power.
 
 **Recipe**
 
-**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_wood_item_clear.png" width="24" height="24" alt="Wooden Diamond Transport Pipe" title="Wooden Diamond Transport Pipe"> [[Wooden Diamond Transport Pipe]] + [Lapis Block](https://minecraft.wiki/w/Lapis_Block)
+**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_wood_item_clear.png" width="24" height="24" alt="Wooden Diamond Transport Pipe" title="Wooden Diamond Transport Pipe"> [[Wooden Diamond Transport Pipe]] + [Lapis Block](https://minecraft.wiki/w/Lapis_Block)
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/emzuli_item_clear.png" width="40" height="40" alt="Emzuli Transport Pipe" title="Emzuli Transport Pipe"> **Emzuli Transport Pipe**
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/emzuli_item_clear.png" width="40" height="40" alt="Emzuli Transport Pipe" title="Emzuli Transport Pipe"> **Emzuli Transport Pipe**
 
 ## Pipe Mechanics
 

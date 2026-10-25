@@ -1,6 +1,6 @@
 # Diamond Transport Pipe
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_item_itemstack.png" width="64" height="64" align="right" alt="Diamond Transport Pipe">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_item_itemstack.png" width="64" height="64" align="right" alt="Diamond Transport Pipe">
 
 A Diamond Transport Pipe is used to transport items from a pipe in a direction set by its filter into either another adjacent pipe or inventory.
 
@@ -10,9 +10,13 @@ A Diamond Transport Pipe is used to transport items from a pipe in a direction s
 <tr><td align="center" width="40" height="40"><sub>Diamond Gems</sub></td><td align="center" width="40" height="40"><sub>Colorless Glass Blocks</sub></td><td align="center" width="40" height="40"><sub>Diamond Gems</sub></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_item_itemstack.png" width="40" height="40" alt="Diamond Transport Pipe" title="Diamond Transport Pipe"> **Diamond Transport Pipe** ×8
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_item_itemstack.png" width="40" height="40" alt="Diamond Transport Pipe" title="Diamond Transport Pipe"> **Diamond Transport Pipe** ×8
 
 <sub>Ingredients: _Diamond Gems_ (any) · _Colorless Glass Blocks_ (any)</sub>
+
+_Recipe (buildcraftunofficial:hidden_shapeless) → <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_item_itemstack.png" width="40" height="40" alt="Diamond Transport Pipe" title="Diamond Transport Pipe"> **Diamond Transport Pipe**_
+
+_Recipe (buildcraftunofficial:hidden_shapeless) → <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_item_itemstack.png" width="40" height="40" alt="Diamond Transport Pipe" title="Diamond Transport Pipe"> **Diamond Transport Pipe**_
 
 ## Setting the Filter
 

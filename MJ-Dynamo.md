@@ -12,7 +12,7 @@ It generates a base **4 MJ/t worth of FE** through the piston face. Exact FE-to-
 <table>
 <tr><td align="center" width="40" height="40"><sub>Redstone</sub></td><td align="center" width="40" height="40"><sub>Colorless Glass Blocks</sub></td><td align="center" width="40" height="40"><sub>Redstone</sub></td></tr>
 <tr><td align="center" width="40" height="40"></td><td align="center" width="40" height="40"><sub>Piston</sub></td><td align="center" width="40" height="40"></td></tr>
-<tr><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/gear_iron.png" width="32" height="32" alt="Iron Gear" title="Iron Gear"></td><td align="center" width="40" height="40"><sub>Redstone</sub></td><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/gear_iron.png" width="32" height="32" alt="Iron Gear" title="Iron Gear"></td></tr>
+<tr><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/gear_iron.png" width="32" height="32" alt="Iron Gear" title="Iron Gear"></td><td align="center" width="40" height="40"><sub>Redstone</sub></td><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/gear_iron.png" width="32" height="32" alt="Iron Gear" title="Iron Gear"></td></tr>
 </table>
 
 → **MJ Dynamo**

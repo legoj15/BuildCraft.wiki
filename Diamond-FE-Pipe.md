@@ -1,14 +1,14 @@
 # Diamond FE Pipe
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_rf_m128.png" width="64" height="64" align="right" alt="Diamond FE Pipe">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_rf_m128.png" width="64" height="64" align="right" alt="Diamond FE Pipe">
 
 A Diamond FE Pipe carries Forge Energy at the highest rate of any pipe and can throttle the amount allowed through it.
 
 **Recipe**
 
-**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_power_m128.png" width="24" height="24" alt="Diamond Kinesis Pipe" title="Diamond Kinesis Pipe"> [[Diamond Kinesis Pipe]] + _Redstone Dusts_ (any)
+**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_power_m128.png" width="24" height="24" alt="Diamond Kinesis Pipe" title="Diamond Kinesis Pipe"> [[Diamond Kinesis Pipe]] + _Redstone Dusts_ (any)
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_rf_m128.png" width="40" height="40" alt="Diamond FE Pipe" title="Diamond FE Pipe"> **Diamond FE Pipe**
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_rf_m128.png" width="40" height="40" alt="Diamond FE Pipe" title="Diamond FE Pipe"> **Diamond FE Pipe**
 
 ## Pipe Mechanics
 

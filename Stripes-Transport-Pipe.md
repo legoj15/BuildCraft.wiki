@@ -1,16 +1,16 @@
 # Stripes Transport Pipe
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/stripes_item.png" width="64" height="64" align="right" alt="Stripes Transport Pipe">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/stripes_item.png" width="64" height="64" align="right" alt="Stripes Transport Pipe">
 
 A Striped Transport Pipe is used to break blocks, place blocks use items fed through it and transport them into a connecting pipe/inventory.
 
 **Recipe**
 
 <table>
-<tr><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/gear_gold.png" width="32" height="32" alt="Gold Gear" title="Gold Gear"></td><td align="center" width="40" height="40"><sub>Colorless Glass Blocks</sub></td><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/gear_gold.png" width="32" height="32" alt="Gold Gear" title="Gold Gear"></td></tr>
+<tr><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/gear_gold.png" width="32" height="32" alt="Gold Gear" title="Gold Gear"></td><td align="center" width="40" height="40"><sub>Colorless Glass Blocks</sub></td><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/gear_gold.png" width="32" height="32" alt="Gold Gear" title="Gold Gear"></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/stripes_item.png" width="40" height="40" alt="Stripes Transport Pipe" title="Stripes Transport Pipe"> **Stripes Transport Pipe** ×8
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/stripes_item.png" width="40" height="40" alt="Stripes Transport Pipe" title="Stripes Transport Pipe"> **Stripes Transport Pipe** ×8
 
 <sub>Ingredients: [[Gold Gear]] · _Colorless Glass Blocks_ (any)</sub>
 
@@ -33,7 +33,7 @@ Using Pipe Plugs or painting pipes a different colour can stop pipes connecting.
 ## Powering
 
 It can receive power from any MJ power source such as: an engine, a power adaptor, or a pipe pulsar.
-
+[[Redstone Engine]]
 [[Pipe Power Adaptor]]
 [[Pipe Pulsar]] 
 For each pulse of power it receives, it will use the power it received and attempt to break the block in front of it.

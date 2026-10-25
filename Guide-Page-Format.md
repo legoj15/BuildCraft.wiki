@@ -113,7 +113,7 @@ This tag shows the first recipe found for the given item stack. For example:
 <tr><td align="center" width="40" height="40"></td><td align="center" width="40" height="40"><sub>Stone Crafting Materials</sub></td><td align="center" width="40" height="40"></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/gear_stone.png" width="40" height="40" alt="Stone Gear" title="Stone Gear"> **Stone Gear**
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/gear_stone.png" width="40" height="40" alt="Stone Gear" title="Stone Gear"> **Stone Gear**
 
 <sub>Ingredients: _Stone Crafting Materials_ (any) · _Wooden Gears_ (any)</sub>
 
@@ -133,7 +133,7 @@ You can also pin one specific recipe by its registry id with the `id` attribute.
 
 <sub>Ingredients: [Brick](https://minecraft.wiki/w/Brick) · [Redstone](https://minecraft.wiki/w/Redstone) · [Cobblestone](https://minecraft.wiki/w/Cobblestone)</sub>
 
-Add `type="assembling"` to pin an Assembly Table recipe instead, looked up by its registry name (rather than a crafting recipe's ResourceLocation). This lets a page interleave a gate's crafting and assembly recipes in a deliberate order:
+Add `type="assembling"` to pin an Assembly Table recipe instead, looked up by its registry name (rather than a crafting recipe's id). This lets a page interleave a gate's crafting and assembly recipes in a deliberate order:
 
 ```xml
 <recipe id="gate-and-IRON-NO_MODIFIER" type="assembling"/>
@@ -161,7 +161,7 @@ This tag shows all recipes for the given item stack. For example:
 <tr><td align="center" width="40" height="40"></td><td align="center" width="40" height="40"><sub>Wooden Rods</sub></td><td align="center" width="40" height="40"></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/gear_wood.png" width="40" height="40" alt="Wood Gear" title="Wood Gear"> **Wood Gear**
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/gear_wood.png" width="40" height="40" alt="Wood Gear" title="Wood Gear"> **Wood Gear**
 
 <sub>Ingredients: _Wooden Rods_ (any)</sub>
 
@@ -185,7 +185,7 @@ This effectively combines the above two tags into one, for example:
 <tr><td align="center" width="40" height="40"><sub>Normal Cobblestones</sub></td><td align="center" width="40" height="40"><sub>Gravel</sub></td><td align="center" width="40" height="40"><sub>Normal Cobblestones</sub></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/structure.png" width="40" height="40" alt="Cobblestone Structure Pipe" title="Cobblestone Structure Pipe"> **Cobblestone Structure Pipe** ×8
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/structure.png" width="40" height="40" alt="Cobblestone Structure Pipe" title="Cobblestone Structure Pipe"> **Cobblestone Structure Pipe** ×8
 
 <sub>Ingredients: _Normal Cobblestones_ (any) · [Gravel](https://minecraft.wiki/w/Gravel)</sub>
 
@@ -206,4 +206,4 @@ For example:
 <image src="buildcraftunofficial:item/wrench" width="64" height="64"/>
 ```
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/wrench.png" width="64" height="64" alt="image">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/wrench.png" width="64" height="64" alt="image">

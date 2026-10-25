@@ -1,6 +1,6 @@
 # Electronic Library
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/block/library/back.png" width="64" height="64" align="right" alt="Electronic Library">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/block/library/back.png" width="64" height="64" align="right" alt="Electronic Library">
 
 The Electronic Library is a lossless way to store templates and blueprints for yourself. Data stored in one Electronic Library is accessible in all other ones as well.
 
@@ -14,11 +14,11 @@ Two slot rows on the right run the transfers:
 **Crafting**
 
 <table>
-<tr><td align="center" width="40" height="40"><sub>Iron Ingots</sub></td><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/gear_iron.png" width="32" height="32" alt="Iron Gear" title="Iron Gear"></td><td align="center" width="40" height="40"><sub>Iron Ingots</sub></td></tr>
-<tr><td align="center" width="40" height="40"><sub>Bookshelf</sub></td><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/blueprint_clean.png" width="32" height="32" alt="Blueprint" title="Blueprint"></td><td align="center" width="40" height="40"><sub>Bookshelf</sub></td></tr>
+<tr><td align="center" width="40" height="40"><sub>Iron Ingots</sub></td><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/gear_iron.png" width="32" height="32" alt="Iron Gear" title="Iron Gear"></td><td align="center" width="40" height="40"><sub>Iron Ingots</sub></td></tr>
+<tr><td align="center" width="40" height="40"><sub>Bookshelf</sub></td><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/blueprint_clean.png" width="32" height="32" alt="Blueprint" title="Blueprint"></td><td align="center" width="40" height="40"><sub>Bookshelf</sub></td></tr>
 <tr><td align="center" width="40" height="40"><sub>Iron Ingots</sub></td><td align="center" width="40" height="40"><sub>Redstone</sub></td><td align="center" width="40" height="40"><sub>Iron Ingots</sub></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/block/library/back.png" width="40" height="40" alt="Electronic Library" title="Electronic Library"> **Electronic Library**
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/block/library/back.png" width="40" height="40" alt="Electronic Library" title="Electronic Library"> **Electronic Library**
 
 <sub>Ingredients: _Iron Ingots_ (any) · [[Iron Gear]] · [Bookshelf](https://minecraft.wiki/w/Bookshelf) · [[Blueprint]] · [Redstone](https://minecraft.wiki/w/Redstone)</sub>

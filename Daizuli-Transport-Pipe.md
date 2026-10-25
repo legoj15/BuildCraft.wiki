@@ -1,6 +1,6 @@
 # Daizuli Transport Pipe
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/daizuli_item_white.png" width="64" height="64" align="right" alt="Daizuli Transport Pipe">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/daizuli_item_white.png" width="64" height="64" align="right" alt="Daizuli Transport Pipe">
 
 A Daizuli Transport Pipe is used to transport send painted items it receives in one direction towards a connecting pipe/inventory.
 
@@ -10,7 +10,7 @@ A Daizuli Transport Pipe is used to transport send painted items it receives in 
 <tr><td align="center" width="40" height="40"><sub>Lapis Block</sub></td><td align="center" width="40" height="40"><sub>Colorless Glass Blocks</sub></td><td align="center" width="40" height="40"><sub>Diamond Gems</sub></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/daizuli_item_white.png" width="40" height="40" alt="Daizuli Transport Pipe" title="Daizuli Transport Pipe"> **Daizuli Transport Pipe** ×8
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/daizuli_item_white.png" width="40" height="40" alt="Daizuli Transport Pipe" title="Daizuli Transport Pipe"> **Daizuli Transport Pipe** ×8
 
 <sub>Ingredients: [Lapis Block](https://minecraft.wiki/w/Lapis_Block) · _Colorless Glass Blocks_ (any) · _Diamond Gems_ (any)</sub>
 

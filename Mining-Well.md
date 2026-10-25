@@ -1,6 +1,6 @@
 # Mining Well
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/block/mining_well/side.png" width="64" height="64" align="right" alt="Mining Well">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/block/mining_well/side.png" width="64" height="64" align="right" alt="Mining Well">
 
 The Mining well is a machine that is used to automatically mine straight down all the way to bedrock.
 
@@ -13,11 +13,11 @@ The harder the block it is trying to break is, the longer it takes to mine.
 
 <table>
 <tr><td align="center" width="40" height="40"><sub>Iron Ingots</sub></td><td align="center" width="40" height="40"><sub>Redstone Dusts</sub></td><td align="center" width="40" height="40"><sub>Iron Ingots</sub></td></tr>
-<tr><td align="center" width="40" height="40"><sub>Iron Ingots</sub></td><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/gear_iron.png" width="32" height="32" alt="Iron Gear" title="Iron Gear"></td><td align="center" width="40" height="40"><sub>Iron Ingots</sub></td></tr>
+<tr><td align="center" width="40" height="40"><sub>Iron Ingots</sub></td><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/gear_iron.png" width="32" height="32" alt="Iron Gear" title="Iron Gear"></td><td align="center" width="40" height="40"><sub>Iron Ingots</sub></td></tr>
 <tr><td align="center" width="40" height="40"><sub>Iron Ingots</sub></td><td align="center" width="40" height="40"><sub>Iron Pickaxe</sub></td><td align="center" width="40" height="40"><sub>Iron Ingots</sub></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/block/mining_well/side.png" width="40" height="40" alt="Mining Well" title="Mining Well"> **Mining Well**
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/block/mining_well/side.png" width="40" height="40" alt="Mining Well" title="Mining Well"> **Mining Well**
 
 <sub>Ingredients: _Iron Ingots_ (any) · _Redstone Dusts_ (any) · [[Iron Gear]] · [Iron Pickaxe](https://minecraft.wiki/w/Iron_Pickaxe)</sub>
 

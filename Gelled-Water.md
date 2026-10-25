@@ -1,6 +1,6 @@
 # Gelled Water
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/gelled_water.png" width="64" height="64" align="right" alt="Gelled Water">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/gelled_water.png" width="64" height="64" align="right" alt="Gelled Water">
 
 Gelled Water is an itemized form of water that is easier to store and makes clearing out small volumes of water trivial.
 
@@ -16,7 +16,7 @@ Obtained by using a **Water Gellifier** on a water source, Gelled Water is obtai
 <tr><td align="center" width="40" height="40"></td><td align="center" width="40" height="40"><sub>Sand</sub></td><td align="center" width="40" height="40"></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/water_gel_spawn.png" width="40" height="40" alt="Water Gellifier" title="Water Gellifier"> **Water Gellifier**
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/water_gel_spawn.png" width="40" height="40" alt="Water Gellifier" title="Water Gellifier"> **Water Gellifier**
 
 <sub>Ingredients: [Sand](https://minecraft.wiki/w/Sand) · **Residue (§bCool§r) Bucket**</sub>
 

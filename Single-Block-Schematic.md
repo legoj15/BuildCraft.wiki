@@ -1,6 +1,6 @@
 # Single Block Schematic
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/schematic_single_used.png" width="64" height="64" align="right" alt="Single Block Schematic">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/schematic_single_used.png" width="64" height="64" align="right" alt="Single Block Schematic">
 
 Single Block Schematics are blueprints for a single block. It will capture all of the information for that specific block for it to be placed again by hand, or used in a Replacer.
 
@@ -17,6 +17,6 @@ If you're looking for a way to copy entire structures exactly, or just their gen
 
 **Shapeless:** [Paper](https://minecraft.wiki/w/Paper) + [Paper](https://minecraft.wiki/w/Paper) + _Lapis Gems_ (any)
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/schematic_single_clean.png" width="40" height="40" alt="Single Block Schematic" title="Single Block Schematic"> **Single Block Schematic** ×4
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/schematic_single_clean.png" width="40" height="40" alt="Single Block Schematic" title="Single Block Schematic"> **Single Block Schematic** ×4
 
 **Used to craft:** [[Replacer]]

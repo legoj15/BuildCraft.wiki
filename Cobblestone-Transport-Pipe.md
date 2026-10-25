@@ -1,18 +1,22 @@
 # Cobblestone Transport Pipe
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/cobblestone_item.png" width="64" height="64" align="right" alt="Cobblestone Transport Pipe">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/cobblestone_item.png" width="64" height="64" align="right" alt="Cobblestone Transport Pipe">
 
 A Cobblestone Transport Pipe is used to transport items from a pipe into connecting pipes/inventories.
 
 **Recipe**
 
 <table>
-<tr><td align="center" width="40" height="40"><sub>Normal Cobblestones</sub></td><td align="center" width="40" height="40"><sub>Colorless Glass Blocks</sub></td><td align="center" width="40" height="40"><sub>Normal Cobblestones</sub></td></tr>
+<tr><td align="center" width="40" height="40"><sub>Stone Tool Materials</sub></td><td align="center" width="40" height="40"><sub>Colorless Glass Blocks</sub></td><td align="center" width="40" height="40"><sub>Stone Tool Materials</sub></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/cobblestone_item.png" width="40" height="40" alt="Cobblestone Transport Pipe" title="Cobblestone Transport Pipe"> **Cobblestone Transport Pipe** ×8
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/cobblestone_item.png" width="40" height="40" alt="Cobblestone Transport Pipe" title="Cobblestone Transport Pipe"> **Cobblestone Transport Pipe** ×8
 
-<sub>Ingredients: _Normal Cobblestones_ (any) · _Colorless Glass Blocks_ (any)</sub>
+<sub>Ingredients: _Stone Tool Materials_ (any) · _Colorless Glass Blocks_ (any)</sub>
+
+_Recipe (buildcraftunofficial:hidden_shapeless) → <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/cobblestone_item.png" width="40" height="40" alt="Cobblestone Transport Pipe" title="Cobblestone Transport Pipe"> **Cobblestone Transport Pipe**_
+
+_Recipe (buildcraftunofficial:hidden_shapeless) → <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/cobblestone_item.png" width="40" height="40" alt="Cobblestone Transport Pipe" title="Cobblestone Transport Pipe"> **Cobblestone Transport Pipe**_
 
 ## Pipe Mechanics
 

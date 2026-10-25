@@ -1,14 +1,14 @@
 # Wooden Diamond FE Pipe
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_wood_rf_clear.png" width="64" height="64" align="right" alt="Wooden Diamond FE Pipe">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_wood_rf_clear.png" width="64" height="64" align="right" alt="Wooden Diamond FE Pipe">
 
 A Wooden Diamond FE Pipe draws Forge Energy out of an adjacent source and feeds it into a network at a very high rate.
 
 **Recipe**
 
-**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_wood_power_clear.png" width="24" height="24" alt="Wooden Diamond Kinesis Pipe" title="Wooden Diamond Kinesis Pipe"> [[Wooden Diamond Kinesis Pipe]] + _Redstone Dusts_ (any)
+**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_wood_power_clear.png" width="24" height="24" alt="Wooden Diamond Kinesis Pipe" title="Wooden Diamond Kinesis Pipe"> [[Wooden Diamond Kinesis Pipe]] + _Redstone Dusts_ (any)
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_wood_rf_clear.png" width="40" height="40" alt="Wooden Diamond FE Pipe" title="Wooden Diamond FE Pipe"> **Wooden Diamond FE Pipe**
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_wood_rf_clear.png" width="40" height="40" alt="Wooden Diamond FE Pipe" title="Wooden Diamond FE Pipe"> **Wooden Diamond FE Pipe**
 
 ## Pipe Mechanics
 

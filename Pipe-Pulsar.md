@@ -1,6 +1,6 @@
 # Pipe Pulsar
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/block/plugs/pulsar_static.png" width="64" height="64" align="right" alt="Pipe Pulsar">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/block/plugs/pulsar_static.png" width="64" height="64" align="right" alt="Pipe Pulsar">
 
 The Pipe Pulsar is a pluggable used to provide small amounts of power to power-accepting pipes.
 

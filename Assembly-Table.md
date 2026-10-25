@@ -1,6 +1,6 @@
 # Assembly Table
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/block/table/assembly/top.png" width="64" height="64" align="right" alt="Assembly Table">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/block/table/assembly/top.png" width="64" height="64" align="right" alt="Assembly Table">
 
 The Assembly Table is a laser-powered crafter for BuildCraft-only recipes — chipsets, gate plugs, wires, lens plugs, pulsars, light sensors, timers, the gate copier, and facades. Multiple recipes can be queued at once; the table batches them round-robin while laser power accumulates.
 
@@ -16,10 +16,10 @@ Outputs eject to any adjacent inventory or pipe on any face, or spill into the w
 <table>
 <tr><td align="center" width="40" height="40"><sub>Obsidian</sub></td><td align="center" width="40" height="40"><sub>Diamond Gems</sub></td><td align="center" width="40" height="40"><sub>Obsidian</sub></td></tr>
 <tr><td align="center" width="40" height="40"><sub>Obsidian</sub></td><td align="center" width="40" height="40"><sub>Redstone Dusts</sub></td><td align="center" width="40" height="40"><sub>Obsidian</sub></td></tr>
-<tr><td align="center" width="40" height="40"><sub>Obsidian</sub></td><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/gear_diamond.png" width="32" height="32" alt="Diamond Gear" title="Diamond Gear"></td><td align="center" width="40" height="40"><sub>Obsidian</sub></td></tr>
+<tr><td align="center" width="40" height="40"><sub>Obsidian</sub></td><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/gear_diamond.png" width="32" height="32" alt="Diamond Gear" title="Diamond Gear"></td><td align="center" width="40" height="40"><sub>Obsidian</sub></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/block/table/assembly/top.png" width="40" height="40" alt="Assembly Table" title="Assembly Table"> **Assembly Table**
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/block/table/assembly/top.png" width="40" height="40" alt="Assembly Table" title="Assembly Table"> **Assembly Table**
 
 <sub>Ingredients: [Obsidian](https://minecraft.wiki/w/Obsidian) · _Diamond Gems_ (any) · _Redstone Dusts_ (any) · [[Diamond Gear]]</sub>
 

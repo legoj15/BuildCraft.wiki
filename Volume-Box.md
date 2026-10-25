@@ -1,6 +1,6 @@
 # Volume Box
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/lasers/marker_volume_connected.png" width="64" height="64" align="right" alt="Volume Box">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/lasers/marker_volume_connected.png" width="64" height="64" align="right" alt="Volume Box">
 
 The Volume Box is only available in creative mode or with cheats. It is manipulable with a marker connector.
 [[Marker Connector]]

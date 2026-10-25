@@ -1,6 +1,6 @@
 # Template
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/template_clean.png" width="64" height="64" align="right" alt="Template">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/template_clean.png" width="64" height="64" align="right" alt="Template">
 
 A blank Template, ready to be filled by an Architect Table. Stacks to 16. Records only which positions in the captured volume are occupied. Scans roughly three times faster than a Blueprint and takes up less file size.
 
@@ -18,6 +18,6 @@ If building every individual block 1:1 while even keeping the contents of chests
 <tr><td align="center" width="40" height="40"><sub>Paper</sub></td><td align="center" width="40" height="40"><sub>Paper</sub></td><td align="center" width="40" height="40"><sub>Paper</sub></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/template_clean.png" width="40" height="40" alt="Template" title="Template"> **Template** ×4
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/template_clean.png" width="40" height="40" alt="Template" title="Template"> **Template** ×4
 
 <sub>Ingredients: [Paper](https://minecraft.wiki/w/Paper) · _Black Dyes_ (any)</sub>

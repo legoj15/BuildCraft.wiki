@@ -1,6 +1,6 @@
 # Cobblestone Structure Pipe
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/structure.png" width="64" height="64" align="right" alt="Cobblestone Structure Pipe">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/structure.png" width="64" height="64" align="right" alt="Cobblestone Structure Pipe">
 
 A Structure Pipe is a pipe which can carry gates/pipe wires but nothing can travel through it.
 
@@ -10,7 +10,7 @@ A Structure Pipe is a pipe which can carry gates/pipe wires but nothing can trav
 <tr><td align="center" width="40" height="40"><sub>Normal Cobblestones</sub></td><td align="center" width="40" height="40"><sub>Gravel</sub></td><td align="center" width="40" height="40"><sub>Normal Cobblestones</sub></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/structure.png" width="40" height="40" alt="Cobblestone Structure Pipe" title="Cobblestone Structure Pipe"> **Cobblestone Structure Pipe** ×8
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/structure.png" width="40" height="40" alt="Cobblestone Structure Pipe" title="Cobblestone Structure Pipe"> **Cobblestone Structure Pipe** ×8
 
 <sub>Ingredients: _Normal Cobblestones_ (any) · [Gravel](https://minecraft.wiki/w/Gravel)</sub>
 

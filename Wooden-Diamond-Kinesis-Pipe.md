@@ -1,18 +1,16 @@
 # Wooden Diamond Kinesis Pipe
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_wood_power_clear.png" width="64" height="64" align="right" alt="Wooden Diamond Kinesis Pipe">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_wood_power_clear.png" width="64" height="64" align="right" alt="Wooden Diamond Kinesis Pipe">
 
 A Wooden Diamond Kinesis Pipe draws MJ power out of an adjacent source and feeds it into a network at a very high rate.
 
 **Recipe**
 
-**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_wood_item_clear.png" width="24" height="24" alt="Wooden Diamond Transport Pipe" title="Wooden Diamond Transport Pipe"> [[Wooden Diamond Transport Pipe]] + _Redstone Dusts_ (any)
+**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_wood_item_clear.png" width="24" height="24" alt="Wooden Diamond Transport Pipe" title="Wooden Diamond Transport Pipe"> [[Wooden Diamond Transport Pipe]] + _Redstone Dusts_ (any)
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_wood_power_clear.png" width="40" height="40" alt="Wooden Diamond Kinesis Pipe" title="Wooden Diamond Kinesis Pipe"> **Wooden Diamond Kinesis Pipe**
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_wood_power_clear.png" width="40" height="40" alt="Wooden Diamond Kinesis Pipe" title="Wooden Diamond Kinesis Pipe"> **Wooden Diamond Kinesis Pipe**
 
-**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_wood_rf_clear.png" width="24" height="24" alt="Wooden Diamond FE Pipe" title="Wooden Diamond FE Pipe"> [[Wooden Diamond FE Pipe]]
-
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_wood_power_clear.png" width="40" height="40" alt="Wooden Diamond Kinesis Pipe" title="Wooden Diamond Kinesis Pipe"> **Wooden Diamond Kinesis Pipe**
+_Recipe (buildcraftunofficial:hidden_shapeless) → <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_wood_power_clear.png" width="40" height="40" alt="Wooden Diamond Kinesis Pipe" title="Wooden Diamond Kinesis Pipe"> **Wooden Diamond Kinesis Pipe**_
 
 ## Pipe Mechanics
 
@@ -29,4 +27,4 @@ Any engine other than the Redstone Engine can feed it.
 
 **Usages**
 
-**Used to craft:** [[Wooden Diamond FE Pipe]]
+**Used to craft:** [[Wooden Diamond Transport Pipe]], [[Wooden Diamond FE Pipe]]

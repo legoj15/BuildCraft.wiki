@@ -1,6 +1,6 @@
 # Land Mark
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/marker_volume.png" width="64" height="64" align="right" alt="Land Mark">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/marker_volume.png" width="64" height="64" align="right" alt="Land Mark">
 
 The Land Mark is used to designate where you want your large scale machines to work.
 
@@ -16,7 +16,7 @@ To connect your Land Marks, place them on the same axis of the world as each oth
 <tr><td align="center" width="40" height="40"><sub>Redstone Torch</sub></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/marker_volume.png" width="40" height="40" alt="Land Mark" title="Land Mark"> **Land Mark**
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/marker_volume.png" width="40" height="40" alt="Land Mark" title="Land Mark"> **Land Mark**
 
 <sub>Ingredients: [Lapis Lazuli](https://minecraft.wiki/w/Lapis_Lazuli) · [Redstone Torch](https://minecraft.wiki/w/Redstone_Torch)</sub>
 

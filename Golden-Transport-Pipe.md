@@ -1,6 +1,6 @@
 # Golden Transport Pipe
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/gold_item.png" width="64" height="64" align="right" alt="Golden Transport Pipe">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/gold_item.png" width="64" height="64" align="right" alt="Golden Transport Pipe">
 
 A Gold Transport Pipe is used to quickly transport them to connecting pipes/inventories.
 
@@ -10,9 +10,13 @@ A Gold Transport Pipe is used to quickly transport them to connecting pipes/inve
 <tr><td align="center" width="40" height="40"><sub>Gold Ingots</sub></td><td align="center" width="40" height="40"><sub>Colorless Glass Blocks</sub></td><td align="center" width="40" height="40"><sub>Gold Ingots</sub></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/gold_item.png" width="40" height="40" alt="Golden Transport Pipe" title="Golden Transport Pipe"> **Golden Transport Pipe** ×8
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/gold_item.png" width="40" height="40" alt="Golden Transport Pipe" title="Golden Transport Pipe"> **Golden Transport Pipe** ×8
 
 <sub>Ingredients: _Gold Ingots_ (any) · _Colorless Glass Blocks_ (any)</sub>
+
+_Recipe (buildcraftunofficial:hidden_shapeless) → <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/gold_item.png" width="40" height="40" alt="Golden Transport Pipe" title="Golden Transport Pipe"> **Golden Transport Pipe**_
+
+_Recipe (buildcraftunofficial:hidden_shapeless) → <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/gold_item.png" width="40" height="40" alt="Golden Transport Pipe" title="Golden Transport Pipe"> **Golden Transport Pipe**_
 
 ## Pipe Mechanics
 

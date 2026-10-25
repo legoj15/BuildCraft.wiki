@@ -1,6 +1,6 @@
 # Lens
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/block/plugs/lens.png" width="64" height="64" align="right" alt="Lens">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/block/plugs/lens.png" width="64" height="64" align="right" alt="Lens">
 
 Lenses and Filters are pipe plugs used to paint and filter any item that travels through it.
 

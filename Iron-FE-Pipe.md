@@ -1,14 +1,14 @@
 # Iron FE Pipe
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/iron_rf_m128.png" width="64" height="64" align="right" alt="Iron FE Pipe">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/iron_rf_m128.png" width="64" height="64" align="right" alt="Iron FE Pipe">
 
 An Iron FE Pipe carries Forge Energy and can throttle the amount allowed through it.
 
 **Recipe**
 
-**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/iron_power_m128.png" width="24" height="24" alt="Iron Kinesis Pipe" title="Iron Kinesis Pipe"> [[Iron Kinesis Pipe]] + _Redstone Dusts_ (any)
+**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/iron_power_m128.png" width="24" height="24" alt="Iron Kinesis Pipe" title="Iron Kinesis Pipe"> [[Iron Kinesis Pipe]] + _Redstone Dusts_ (any)
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/iron_rf_m128.png" width="40" height="40" alt="Iron FE Pipe" title="Iron FE Pipe"> **Iron FE Pipe**
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/iron_rf_m128.png" width="40" height="40" alt="Iron FE Pipe" title="Iron FE Pipe"> **Iron FE Pipe**
 
 ## Pipe Mechanics
 

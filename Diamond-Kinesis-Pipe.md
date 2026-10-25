@@ -1,18 +1,16 @@
 # Diamond Kinesis Pipe
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_power_m128.png" width="64" height="64" align="right" alt="Diamond Kinesis Pipe">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_power_m128.png" width="64" height="64" align="right" alt="Diamond Kinesis Pipe">
 
 A Diamond Kinesis Pipe carries MJ power at the highest rate of any pipe and can throttle the amount allowed through it.
 
 **Recipe**
 
-**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_item_itemstack.png" width="24" height="24" alt="Diamond Transport Pipe" title="Diamond Transport Pipe"> [[Diamond Transport Pipe]] + _Redstone Dusts_ (any)
+**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_item_itemstack.png" width="24" height="24" alt="Diamond Transport Pipe" title="Diamond Transport Pipe"> [[Diamond Transport Pipe]] + _Redstone Dusts_ (any)
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_power_m128.png" width="40" height="40" alt="Diamond Kinesis Pipe" title="Diamond Kinesis Pipe"> **Diamond Kinesis Pipe**
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_power_m128.png" width="40" height="40" alt="Diamond Kinesis Pipe" title="Diamond Kinesis Pipe"> **Diamond Kinesis Pipe**
 
-**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_rf_m128.png" width="24" height="24" alt="Diamond FE Pipe" title="Diamond FE Pipe"> [[Diamond FE Pipe]]
-
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_power_m128.png" width="40" height="40" alt="Diamond Kinesis Pipe" title="Diamond Kinesis Pipe"> **Diamond Kinesis Pipe**
+_Recipe (buildcraftunofficial:hidden_shapeless) → <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/diamond_power_m128.png" width="40" height="40" alt="Diamond Kinesis Pipe" title="Diamond Kinesis Pipe"> **Diamond Kinesis Pipe**_
 
 ## Pipe Mechanics
 
@@ -28,4 +26,4 @@ A gate placed on the pipe can set the same limit automatically with the Set Powe
 
 **Usages**
 
-**Used to craft:** [[Diamond FE Pipe]]
+**Used to craft:** [[Diamond Transport Pipe]], [[Diamond FE Pipe]]

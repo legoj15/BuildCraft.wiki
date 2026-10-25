@@ -1,18 +1,16 @@
 # Stone Kinesis Pipe
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/stone_power.png" width="64" height="64" align="right" alt="Stone Kinesis Pipe">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/stone_power.png" width="64" height="64" align="right" alt="Stone Kinesis Pipe">
 
 A Stone Kinesis Pipe carries MJ power onward through a network at a moderate transfer rate.
 
 **Recipe**
 
-**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/stone_item.png" width="24" height="24" alt="Stone Transport Pipe" title="Stone Transport Pipe"> [[Stone Transport Pipe]] + _Redstone Dusts_ (any)
+**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/stone_item.png" width="24" height="24" alt="Stone Transport Pipe" title="Stone Transport Pipe"> [[Stone Transport Pipe]] + _Redstone Dusts_ (any)
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/stone_power.png" width="40" height="40" alt="Stone Kinesis Pipe" title="Stone Kinesis Pipe"> **Stone Kinesis Pipe**
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/stone_power.png" width="40" height="40" alt="Stone Kinesis Pipe" title="Stone Kinesis Pipe"> **Stone Kinesis Pipe**
 
-**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/stone_rf.png" width="24" height="24" alt="Stone FE Pipe" title="Stone FE Pipe"> [[Stone FE Pipe]]
-
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/stone_power.png" width="40" height="40" alt="Stone Kinesis Pipe" title="Stone Kinesis Pipe"> **Stone Kinesis Pipe**
+_Recipe (buildcraftunofficial:hidden_shapeless) → <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/stone_power.png" width="40" height="40" alt="Stone Kinesis Pipe" title="Stone Kinesis Pipe"> **Stone Kinesis Pipe**_
 
 ## Pipe Mechanics
 
@@ -26,4 +24,4 @@ Pipe Plugs, or painting pipes a different colour, can also stop pipes connecting
 
 **Usages**
 
-**Used to craft:** [[Stone FE Pipe]]
+**Used to craft:** [[Stone Transport Pipe]], [[Stone FE Pipe]]

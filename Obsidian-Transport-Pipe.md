@@ -1,6 +1,6 @@
 # Obsidian Transport Pipe
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/obsidian_item.png" width="64" height="64" align="right" alt="Obsidian Transport Pipe">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/obsidian_item.png" width="64" height="64" align="right" alt="Obsidian Transport Pipe">
 
 A Obsidian Transport Pipe is used to pick up in world items and transport them into a connecting pipe/inventory.
 
@@ -10,7 +10,7 @@ A Obsidian Transport Pipe is used to pick up in world items and transport them i
 <tr><td align="center" width="40" height="40"><sub>Obsidian</sub></td><td align="center" width="40" height="40"><sub>Colorless Glass Blocks</sub></td><td align="center" width="40" height="40"><sub>Obsidian</sub></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/obsidian_item.png" width="40" height="40" alt="Obsidian Transport Pipe" title="Obsidian Transport Pipe"> **Obsidian Transport Pipe** ×8
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/obsidian_item.png" width="40" height="40" alt="Obsidian Transport Pipe" title="Obsidian Transport Pipe"> **Obsidian Transport Pipe** ×8
 
 <sub>Ingredients: [Obsidian](https://minecraft.wiki/w/Obsidian) · _Colorless Glass Blocks_ (any)</sub>
 
@@ -32,7 +32,7 @@ Using Pipe Plugs or painting pipes a different colour can stop pipes connecting.
 ## Powering
 
 It can receive power from any MJ power source such as: an engine, a power adaptor, or a pipe pulsar.
-
+[[Redstone Engine]]
 [[Pipe Power Adaptor]]
 [[Pipe Pulsar]] 
 For each pulse of power it receives, it will pick up items from the ground.

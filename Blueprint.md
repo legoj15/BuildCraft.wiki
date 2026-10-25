@@ -1,6 +1,6 @@
 # Blueprint
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/blueprint_clean.png" width="64" height="64" align="right" alt="Blueprint">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/blueprint_clean.png" width="64" height="64" align="right" alt="Blueprint">
 
 A blank Blueprint, ready to be filled by an [[Architect Table]]. Stacks to 16. Once a captured area is scanned onto it, the result is a unique single-stack item carrying the full block-state of that area, which a [[Builder]] can re-create.
 
@@ -18,7 +18,7 @@ If only the general shape of a structure is needed, see [[Template]] for faster 
 <tr><td align="center" width="40" height="40"><sub>Paper</sub></td><td align="center" width="40" height="40"><sub>Paper</sub></td><td align="center" width="40" height="40"><sub>Paper</sub></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/blueprint_clean.png" width="40" height="40" alt="Blueprint" title="Blueprint"> **Blueprint** ×2
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/blueprint_clean.png" width="40" height="40" alt="Blueprint" title="Blueprint"> **Blueprint** ×2
 
 <sub>Ingredients: [Paper](https://minecraft.wiki/w/Paper) · _Lapis Gems_ (any)</sub>
 

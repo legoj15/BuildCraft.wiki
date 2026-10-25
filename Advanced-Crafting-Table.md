@@ -1,6 +1,6 @@
 # Advanced Crafting Table
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/block/table/advanced_crafting/top.png" width="64" height="64" align="right" alt="Advanced Crafting Table">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/block/table/advanced_crafting/top.png" width="64" height="64" align="right" alt="Advanced Crafting Table">
 
 The Advanced Crafting Table is a laser-powered automatic crafter. Load a vanilla crafting recipe into its blueprint grid, pipe the materials in, and pipe finished items out.
 
@@ -15,10 +15,10 @@ Any recipe usable in a crafting table will work.
 <table>
 <tr><td align="center" width="40" height="40"><sub>Obsidian</sub></td><td align="center" width="40" height="40"><sub>Crafting Table</sub></td><td align="center" width="40" height="40"><sub>Obsidian</sub></td></tr>
 <tr><td align="center" width="40" height="40"><sub>Obsidian</sub></td><td align="center" width="40" height="40"><sub>Wooden Chests</sub></td><td align="center" width="40" height="40"><sub>Obsidian</sub></td></tr>
-<tr><td align="center" width="40" height="40"><sub>Obsidian</sub></td><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/chipset_redstone.png" width="32" height="32" alt="Redstone Chipset" title="Redstone Chipset"></td><td align="center" width="40" height="40"><sub>Obsidian</sub></td></tr>
+<tr><td align="center" width="40" height="40"><sub>Obsidian</sub></td><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/chipset_redstone.png" width="32" height="32" alt="Redstone Chipset" title="Redstone Chipset"></td><td align="center" width="40" height="40"><sub>Obsidian</sub></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/block/table/advanced_crafting/top.png" width="40" height="40" alt="Advanced Crafting Table" title="Advanced Crafting Table"> **Advanced Crafting Table**
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/block/table/advanced_crafting/top.png" width="40" height="40" alt="Advanced Crafting Table" title="Advanced Crafting Table"> **Advanced Crafting Table**
 
 <sub>Ingredients: [Obsidian](https://minecraft.wiki/w/Obsidian) · [Crafting Table](https://minecraft.wiki/w/Crafting_Table) · _Wooden Chests_ (any) · [[Redstone Chipset]]</sub>
 

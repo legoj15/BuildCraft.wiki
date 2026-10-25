@@ -1,6 +1,6 @@
 # Combustion Engine
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/block/engine/wood_side.png" width="64" height="64" align="right" alt="Combustion Engine">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/block/engine/wood_side.png" width="64" height="64" align="right" alt="Combustion Engine">
 
 The Combustion Engine is the most powerful engine in BuildCraft and is able to use combustible fuels as a way to produce power.
 
@@ -13,10 +13,10 @@ To make use of these combustible fluids, they must be piped into the engine alon
 <table>
 <tr><td align="center" width="40" height="40"><sub>Iron Ingots</sub></td><td align="center" width="40" height="40"><sub>Iron Ingots</sub></td><td align="center" width="40" height="40"><sub>Iron Ingots</sub></td></tr>
 <tr><td align="center" width="40" height="40"></td><td align="center" width="40" height="40"><sub>Colorless Glass Blocks</sub></td><td align="center" width="40" height="40"></td></tr>
-<tr><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/gear_iron.png" width="32" height="32" alt="Iron Gear" title="Iron Gear"></td><td align="center" width="40" height="40"><sub>Piston</sub></td><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/gear_iron.png" width="32" height="32" alt="Iron Gear" title="Iron Gear"></td></tr>
+<tr><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/gear_iron.png" width="32" height="32" alt="Iron Gear" title="Iron Gear"></td><td align="center" width="40" height="40"><sub>Piston</sub></td><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/gear_iron.png" width="32" height="32" alt="Iron Gear" title="Iron Gear"></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/block/engine/wood_side.png" width="40" height="40" alt="Combustion Engine" title="Combustion Engine"> **Combustion Engine**
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/block/engine/wood_side.png" width="40" height="40" alt="Combustion Engine" title="Combustion Engine"> **Combustion Engine**
 
 <sub>Ingredients: _Iron Ingots_ (any) · _Colorless Glass Blocks_ (any) · [[Iron Gear]] · [Piston](https://minecraft.wiki/w/Piston)</sub>
 

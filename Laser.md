@@ -1,6 +1,6 @@
 # Laser
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/block/laser/bottom.png" width="64" height="64" align="right" alt="Laser">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/block/laser/bottom.png" width="64" height="64" align="right" alt="Laser">
 
 The Laser is a directional power transmitter that converts MJ in its battery into a beam of laser power, feeding any [[Assembly Table]] or [[Advanced Crafting Table]] it can see in front of it.
 
@@ -17,7 +17,7 @@ Multiple Lasers can aim at the same machine.
 <tr><td align="center" width="40" height="40"><sub>Redstone Dusts</sub></td><td align="center" width="40" height="40"><sub>Redstone Dusts</sub></td><td align="center" width="40" height="40"><sub>Obsidian</sub></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/block/laser/bottom.png" width="40" height="40" alt="Laser" title="Laser"> **Laser**
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/block/laser/bottom.png" width="40" height="40" alt="Laser" title="Laser"> **Laser**
 
 <sub>Ingredients: _Redstone Dusts_ (any) · [Obsidian](https://minecraft.wiki/w/Obsidian) · _Diamond Gems_ (any)</sub>
 

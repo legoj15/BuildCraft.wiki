@@ -1,6 +1,6 @@
 # Light Sensor
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/block/plugs/daylight_sensor.png" width="64" height="64" align="right" alt="Light Sensor">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/block/plugs/daylight_sensor.png" width="64" height="64" align="right" alt="Light Sensor">
 
 The Light Sensor is a pluggable used to detect the light level of the block in front of it and provide that data to the Gate on the adjacent side of the same pipe.
 

@@ -2,87 +2,97 @@
 
 [Home](Home)
 
-**Blocks**
-- _Automation_
-  - [[Advanced Crafting Table]]
-  - [[Architect Table]]
-  - [[Assembly Table]]
+**Getting Started**
+- _Tools_
+  - [[BuildCraft Guide Book]]
+  - [[Wrench]]
+- _Crafting Tables_
   - [[Auto Workbench]]
-  - [[Builder]]
-  - [[Chute]]
-  - [[Electronic Library]]
-  - [[Filler]]
-  - [[Filtered Buffer]]
-  - [[Replacer]]
-- _Engines_
-  - [[Combustion Engine]]
-  - [[Creative Engine]]
-  - [[FE Engine]]
-  - [[MJ Dynamo]]
-  - [[Redstone Engine]]
-  - [[Stirling Engine]]
-- _Fluid_
-  - [[Flood Gate]]
-  - [[Pump]]
-  - [[Tank]]
-- _Laser Power_
-  - [[Laser]]
-- _Mining_
-  - [[Mining Well]]
-  - [[Quarry]]
-- _Refining_
-  - [[Distiller]]
-  - [[Heat Exchanger]]
-- _Specialized_
-  - [[Land Mark]]
-  - [[Laser (Decoration)]]
-  - [[Path Mark]]
-
-**Items**
-- _Basic_
-  - [[Pipe Sealant]]
-- _Chipsets_
-  - [[Diamond Chipset]]
-  - [[Gold Chipset]]
-  - [[Iron Chipset]]
-  - [[Quartz Chipset]]
-  - [[Redstone Chipset]]
-- _Fluid_
-  - [[Fragile Fluid Container]]
-  - [[Gelled Water]]
 - _Gears_
   - [[Diamond Gear]]
   - [[Gold Gear]]
   - [[Iron Gear]]
   - [[Stone Gear]]
   - [[Wood Gear]]
-- _Paperwork_
-  - [[Blueprint]]
-  - [[Single Block Schematic]]
-  - [[Template]]
-- _Pluggables_
-  - [[Facade]]
-  - [[Lens]]
-  - [[Light Sensor]]
-  - [[Logic Gates]]
-  - [[Pipe Plug]]
-  - [[Pipe Power Adaptor]]
-  - [[Pipe Pulsar]]
-  - [[Timer]]
-- _Tools_
-  - [[Debugger]]
-  - [[Filler Planner]]
-  - [[Gate Copier]]
-  - [[List]]
-  - [[Marker Connector]]
-  - [[Paintbrush]]
-  - [[Volume Box]]
-  - [[Wrench]]
-- _Wires_
-  - [[Pipe Wires]]
 
-**Pipes**
+**Power**
+- _Engines_
+  - [[Combustion Engine]]
+  - [[Creative Engine]]
+  - [[Engine Blue]]
+  - [[Engine Green]]
+  - [[Engine Overheat]]
+  - [[Engine Red]]
+  - [[Engine Yellow]]
+  - [[FE Engine]]
+  - [[MJ Dynamo]]
+  - [[Redstone Engine]]
+  - [[Stirling Engine]]
+- _Power Delivery_
+  - [[Pipe Power Adaptor]]
+  - [[Power High]]
+  - [[Power Low]]
+  - [[Power Requested]]
+  - [[Set Power Limit]]
+- _Power Transport_
+  - [[Wooden Kinesis Pipe]]
+  - [[Cobblestone Kinesis Pipe]]
+  - [[Stone Kinesis Pipe]]
+  - [[Quartz Kinesis Pipe]]
+  - [[Iron Kinesis Pipe]]
+  - [[Golden Kinesis Pipe]]
+  - [[Sandstone Kinesis Pipe]]
+  - [[Diamond Kinesis Pipe]]
+  - [[Wooden Diamond Kinesis Pipe]]
+- _FE Transport_
+  - [[Wooden FE Pipe]]
+  - [[Cobblestone FE Pipe]]
+  - [[Stone FE Pipe]]
+  - [[Quartz FE Pipe]]
+  - [[Iron FE Pipe]]
+  - [[Golden FE Pipe]]
+  - [[Sandstone FE Pipe]]
+  - [[Diamond FE Pipe]]
+  - [[Wooden Diamond FE Pipe]]
+
+**Transport**
+- _Fluid Transport_
+  - [[Fluids Traversing]]
+  - [[Pipe Sealant]]
+  - [[Wooden Fluid Pipe]]
+  - [[Cobblestone Fluid Pipe]]
+  - [[Stone Fluid Pipe]]
+  - [[Clay Fluid Pipe]]
+  - [[Sandstone Fluid Pipe]]
+  - [[Quartz Fluid Pipe]]
+  - [[Iron Fluid Pipe]]
+  - [[Golden Fluid Pipe]]
+  - [[Diamond Fluid Pipe]]
+  - [[Wooden Diamond Fluid Pipe]]
+  - [[Void Fluid Pipe]]
+- _Inventories_
+  - [[Inventory Below 25]]
+  - [[Inventory Below 50]]
+  - [[Inventory Below 75]]
+  - [[Inventory Contains]]
+  - [[Inventory Empty]]
+  - [[Inventory Full]]
+  - [[Inventory Space]]
+- _Item Logistics_
+  - [[Chute]]
+  - [[Filtered Buffer]]
 - _Item Transport_
+  - [[Emzuli Extraction Presets]]
+  - [[Extraction Preset]]
+  - [[Items Traversing]]
+  - [[Pipe Colour]]
+  - [[Pipe Direction Above]]
+  - [[Pipe Direction Below]]
+  - [[Pipe Direction East]]
+  - [[Pipe Direction North]]
+  - [[Pipe Direction South]]
+  - [[Pipe Direction West]]
+  - [[Set Pipe Direction]]
   - [[Wooden Transport Pipe]]
   - [[Cobblestone Transport Pipe]]
   - [[Stone Transport Pipe]]
@@ -99,59 +109,69 @@
   - [[Daizuli Transport Pipe]]
   - [[Void Transport Pipe]]
   - [[Stripes Transport Pipe]]
-- _Fluid Transport_
-  - [[Wooden Fluid Pipe]]
-  - [[Cobblestone Fluid Pipe]]
-  - [[Stone Fluid Pipe]]
-  - [[Clay Fluid Pipe]]
-  - [[Sandstone Fluid Pipe]]
-  - [[Quartz Fluid Pipe]]
-  - [[Iron Fluid Pipe]]
-  - [[Golden Fluid Pipe]]
-  - [[Diamond Fluid Pipe]]
-  - [[Wooden Diamond Fluid Pipe]]
-  - [[Void Fluid Pipe]]
-- _Power Transport_
-  - [[Wooden Kinesis Pipe]]
-  - [[Cobblestone Kinesis Pipe]]
-  - [[Stone Kinesis Pipe]]
-  - [[Quartz Kinesis Pipe]]
-  - [[Iron Kinesis Pipe]]
-  - [[Golden Kinesis Pipe]]
-  - [[Sandstone Kinesis Pipe]]
-  - [[Diamond Kinesis Pipe]]
-  - [[Wooden Diamond Kinesis Pipe]]
+- _Pluggables_
+  - [[Facade]]
+  - [[Lens]]
+  - [[Pipe Plug]]
 - _Structure_
   - [[Cobblestone Structure Pipe]]
-- _FE Transport_
-  - [[Wooden FE Pipe]]
-  - [[Cobblestone FE Pipe]]
-  - [[Stone FE Pipe]]
-  - [[Quartz FE Pipe]]
-  - [[Iron FE Pipe]]
-  - [[Golden FE Pipe]]
-  - [[Sandstone FE Pipe]]
-  - [[Diamond FE Pipe]]
-  - [[Wooden Diamond FE Pipe]]
 
-**Triggers**
-- _Automation_
+**Gates and Logic**
+- _Gates_
+  - [[Gate Copier]]
+  - [[Logic Gates]]
+- _Machine Control_
   - [[Machine Active]]
+  - [[Machine Control Loop]]
+  - [[Machine Control Off]]
+  - [[Machine Control On]]
   - [[Machine Inactive]]
+- _Pluggables_
+  - [[Light High]]
+  - [[Light Low]]
+  - [[Light Sensor]]
+  - [[Pipe Pulsar]]
+  - [[Power Pulsar]]
+  - [[Single Power Pulse]]
+  - [[Timer]]
   - [[Timer Long]]
   - [[Timer Medium]]
   - [[Timer Short]]
-- _Basic_
+- _Redstone_
   - [[Always On]]
+  - [[Redstone]]
   - [[Redstone Active]]
   - [[Redstone Inactive]]
-- _Engines_
-  - [[Engine Blue]]
-  - [[Engine Green]]
-  - [[Engine Overheat]]
-  - [[Engine Red]]
-  - [[Engine Yellow]]
+- _Wires_
+  - [[Pipe Signals]]
+  - [[Pipe Wires]]
+
+**Building**
+- _Builders_
+  - [[Architect Table]]
+  - [[Builder]]
+  - [[Electronic Library]]
+  - [[Filler]]
+  - [[Filler Patterns]]
+  - [[Replacer]]
+- _Markers_
+  - [[Land Mark]]
+  - [[Marker Connector]]
+  - [[Path Mark]]
+  - [[Volume Box]]
+- _Paperwork_
+  - [[Blueprint]]
+  - [[Single Block Schematic]]
+  - [[Template]]
+- _Tools_
+  - [[Debugger]]
+  - [[Filler Planner]]
+  - [[List]]
+  - [[Paintbrush]]
+
+**Mining and Fluids**
 - _Fluid_
+  - [[Flood Gate]]
   - [[Fluid Below 25]]
   - [[Fluid Below 50]]
   - [[Fluid Below 75]]
@@ -159,55 +179,83 @@
   - [[Fluid Empty]]
   - [[Fluid Full]]
   - [[Fluid Space]]
-- _Fluid Transport_
-  - [[Fluids Traversing]]
-- _Item_
-  - [[Inventory Below 25]]
-  - [[Inventory Below 50]]
-  - [[Inventory Below 75]]
-  - [[Inventory Contains]]
-  - [[Inventory Empty]]
-  - [[Inventory Full]]
-  - [[Inventory Space]]
-- _Item Transport_
-  - [[Items Traversing]]
-- _Pluggables_
-  - [[Light High]]
-  - [[Light Low]]
-- _Power Delivery_
-  - [[Power High]]
-  - [[Power Low]]
-  - [[Power Requested]]
+  - [[Fragile Fluid Container]]
+  - [[Gelled Water]]
+  - [[Pump]]
+  - [[Tank]]
+- _Mining_
+  - [[Mining Well]]
+  - [[Quarry]]
+- _Refining_
+  - [[Distiller]]
+  - [[Heat Exchanger]]
+
+**Silicon**
+- _Chipsets_
+  - [[Diamond Chipset]]
+  - [[Gold Chipset]]
+  - [[Iron Chipset]]
+  - [[Quartz Chipset]]
+  - [[Redstone Chipset]]
+- _Crafting Tables_
+  - [[Advanced Crafting Table]]
+  - [[Assembly Table]]
+  - [[Integration Table]]
+- _Lasers_
+  - [[Laser]]
+  - [[Laser (Decoration)]]
+
+**Robots**
+- _Robot Basics_
+  - [[Getting Started with Robots]]
+  - [[Programming Table]]
+  - [[Redstone Board]]
+  - [[Robot]]
+  - [[Robot Filter]]
+  - [[Robot Filter Tool]]
+  - [[Robot Goto Station]]
+  - [[Robot In Station]]
+  - [[Robot Load Unload Area]]
+  - [[Robot Sleep]]
+  - [[Robot Wake Up]]
+  - [[Robot Work In Area]]
+  - [[Zone Planner]]
+- _Boards_
+  - [[Bomber Board]]
+  - [[Builder Board]]
+  - [[Butcher Board]]
+  - [[Carrier Board]]
+  - [[Delivery Board]]
+  - [[Empty Board]]
+  - [[Farmer Board]]
+  - [[Harvester Board]]
+  - [[Knight Board]]
+  - [[Leaf Cutter Board]]
+  - [[Lumberjack Board]]
+  - [[Miner Board]]
+  - [[Picker Board]]
+  - [[Planter Board]]
+  - [[Pump Board]]
+  - [[Shovelman Board]]
+  - [[Stripes Board]]
+  - [[Tank Board]]
+- _Docking Stations_
+  - [[Docking Station]]
+  - [[Requester]]
+  - [[Station Accept Fluids]]
+  - [[Station Accept Items]]
+  - [[Station Forbid Robot]]
+  - [[Station Force Robot]]
+  - [[Station Linked]]
+  - [[Station Provide Fluids]]
+  - [[Station Provide Items]]
+  - [[Station Request Items]]
+  - [[Station Request Needed Items]]
+  - [[Station Reserved]]
+
+**Other Pages**
 - [[Pipe Empty]]
 
-**Actions**
-- _Automation_
-  - [[Machine Control Loop]]
-  - [[Machine Control Off]]
-  - [[Machine Control On]]
-- _Basic_
-  - [[Redstone]]
-- _Item Transport_
-  - [[Extraction Preset]]
-  - [[Pipe Colour]]
-  - [[Pipe Direction Above]]
-  - [[Pipe Direction Below]]
-  - [[Pipe Direction East]]
-  - [[Pipe Direction North]]
-  - [[Pipe Direction South]]
-  - [[Pipe Direction West]]
-- _Pluggables_
-  - [[Power Pulsar]]
-  - [[Single Power Pulse]]
-
-**Concepts & Mechanics**
-- [[Emzuli Extraction Presets]]
-- [[Filler Patterns]]
-- [[Pipe Signals]]
-- [[Set Pipe Direction]]
-- [[Set Power Limit]]
-
 **Configuration**
-- _Resource Pack_
-  - [[Guide Page Format]]
-  - [[JSON Instruction Format]]
+- [[Guide Page Format]]
+- [[JSON Instruction Format]]

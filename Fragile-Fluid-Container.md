@@ -1,7 +1,5 @@
 # Fragile Fluid Container
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/fragile_fluid_shard_base.png" width="64" height="64" align="right" alt="Fragile Fluid Container">
-
 A Fragile Fluid Shard is an itemized form of a fluid only available via breaking a block that contains fluid.
 
 ## Information

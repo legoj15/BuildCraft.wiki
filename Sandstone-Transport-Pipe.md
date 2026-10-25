@@ -1,6 +1,6 @@
 # Sandstone Transport Pipe
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/sandstone_item.png" width="64" height="64" align="right" alt="Sandstone Transport Pipe">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/sandstone_item.png" width="64" height="64" align="right" alt="Sandstone Transport Pipe">
 
 A Sandstone Transport Pipe is used to transport items from a pipe into connecting pipes.
 
@@ -10,9 +10,13 @@ A Sandstone Transport Pipe is used to transport items from a pipe into connectin
 <tr><td align="center" width="40" height="40"><sub>Blocks Sandstone</sub></td><td align="center" width="40" height="40"><sub>Colorless Glass Blocks</sub></td><td align="center" width="40" height="40"><sub>Blocks Sandstone</sub></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/sandstone_item.png" width="40" height="40" alt="Sandstone Transport Pipe" title="Sandstone Transport Pipe"> **Sandstone Transport Pipe** ×8
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/sandstone_item.png" width="40" height="40" alt="Sandstone Transport Pipe" title="Sandstone Transport Pipe"> **Sandstone Transport Pipe** ×8
 
 <sub>Ingredients: _Blocks Sandstone_ (any) · _Colorless Glass Blocks_ (any)</sub>
+
+_Recipe (buildcraftunofficial:hidden_shapeless) → <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/sandstone_item.png" width="40" height="40" alt="Sandstone Transport Pipe" title="Sandstone Transport Pipe"> **Sandstone Transport Pipe**_
+
+_Recipe (buildcraftunofficial:hidden_shapeless) → <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/sandstone_item.png" width="40" height="40" alt="Sandstone Transport Pipe" title="Sandstone Transport Pipe"> **Sandstone Transport Pipe**_
 
 ## Pipe Mechanics
 

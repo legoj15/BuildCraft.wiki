@@ -1,6 +1,6 @@
 # Gate Copier
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/gatecopier/empty.png" width="64" height="64" align="right" alt="Gate Copier">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/gatecopier/empty.png" width="64" height="64" align="right" alt="Gate Copier">
 
 The Gate Copier will copy the data from a gate to allow it to be pasted onto other gates.
 

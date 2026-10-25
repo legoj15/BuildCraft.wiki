@@ -1,18 +1,22 @@
 # Quartz Transport Pipe
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/quartz_item.png" width="64" height="64" align="right" alt="Quartz Transport Pipe">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/quartz_item.png" width="64" height="64" align="right" alt="Quartz Transport Pipe">
 
 A Quartz Transport Pipe is used to transport items from a pipe into connecting pipes/inventories.
 
 **Recipe**
 
 <table>
-<tr><td align="center" width="40" height="40"><sub>Quartz Block</sub></td><td align="center" width="40" height="40"><sub>Colorless Glass Blocks</sub></td><td align="center" width="40" height="40"><sub>Quartz Block</sub></td></tr>
+<tr><td align="center" width="40" height="40"><sub>Quartz Blocks</sub></td><td align="center" width="40" height="40"><sub>Colorless Glass Blocks</sub></td><td align="center" width="40" height="40"><sub>Quartz Blocks</sub></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/quartz_item.png" width="40" height="40" alt="Quartz Transport Pipe" title="Quartz Transport Pipe"> **Quartz Transport Pipe** ×8
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/quartz_item.png" width="40" height="40" alt="Quartz Transport Pipe" title="Quartz Transport Pipe"> **Quartz Transport Pipe** ×8
 
-<sub>Ingredients: [Quartz Block](https://minecraft.wiki/w/Quartz_Block) · _Colorless Glass Blocks_ (any)</sub>
+<sub>Ingredients: _Quartz Blocks_ (any) · _Colorless Glass Blocks_ (any)</sub>
+
+_Recipe (buildcraftunofficial:hidden_shapeless) → <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/quartz_item.png" width="40" height="40" alt="Quartz Transport Pipe" title="Quartz Transport Pipe"> **Quartz Transport Pipe**_
+
+_Recipe (buildcraftunofficial:hidden_shapeless) → <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/quartz_item.png" width="40" height="40" alt="Quartz Transport Pipe" title="Quartz Transport Pipe"> **Quartz Transport Pipe**_
 
 ## Pipe Mechanics
 

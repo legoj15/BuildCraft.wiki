@@ -1,14 +1,14 @@
 # Golden FE Pipe
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/gold_rf.png" width="64" height="64" align="right" alt="Golden FE Pipe">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/gold_rf.png" width="64" height="64" align="right" alt="Golden FE Pipe">
 
 A Golden FE Pipe carries Forge Energy onward through a network at a very high transfer rate.
 
 **Recipe**
 
-**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/gold_power.png" width="24" height="24" alt="Golden Kinesis Pipe" title="Golden Kinesis Pipe"> [[Golden Kinesis Pipe]] + _Redstone Dusts_ (any)
+**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/gold_power.png" width="24" height="24" alt="Golden Kinesis Pipe" title="Golden Kinesis Pipe"> [[Golden Kinesis Pipe]] + _Redstone Dusts_ (any)
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/gold_rf.png" width="40" height="40" alt="Golden FE Pipe" title="Golden FE Pipe"> **Golden FE Pipe**
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/gold_rf.png" width="40" height="40" alt="Golden FE Pipe" title="Golden FE Pipe"> **Golden FE Pipe**
 
 ## Pipe Mechanics
 

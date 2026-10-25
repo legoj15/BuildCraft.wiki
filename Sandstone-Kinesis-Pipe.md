@@ -1,18 +1,16 @@
 # Sandstone Kinesis Pipe
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/sandstone_power.png" width="64" height="64" align="right" alt="Sandstone Kinesis Pipe">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/sandstone_power.png" width="64" height="64" align="right" alt="Sandstone Kinesis Pipe">
 
 A Sandstone Kinesis Pipe carries MJ power between pipes but never connects to an adjacent block or machine.
 
 **Recipe**
 
-**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/sandstone_item.png" width="24" height="24" alt="Sandstone Transport Pipe" title="Sandstone Transport Pipe"> [[Sandstone Transport Pipe]] + _Redstone Dusts_ (any)
+**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/sandstone_item.png" width="24" height="24" alt="Sandstone Transport Pipe" title="Sandstone Transport Pipe"> [[Sandstone Transport Pipe]] + _Redstone Dusts_ (any)
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/sandstone_power.png" width="40" height="40" alt="Sandstone Kinesis Pipe" title="Sandstone Kinesis Pipe"> **Sandstone Kinesis Pipe**
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/sandstone_power.png" width="40" height="40" alt="Sandstone Kinesis Pipe" title="Sandstone Kinesis Pipe"> **Sandstone Kinesis Pipe**
 
-**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/sandstone_rf.png" width="24" height="24" alt="Sandstone FE Pipe" title="Sandstone FE Pipe"> [[Sandstone FE Pipe]]
-
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/sandstone_power.png" width="40" height="40" alt="Sandstone Kinesis Pipe" title="Sandstone Kinesis Pipe"> **Sandstone Kinesis Pipe**
+_Recipe (buildcraftunofficial:hidden_shapeless) → <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/sandstone_power.png" width="40" height="40" alt="Sandstone Kinesis Pipe" title="Sandstone Kinesis Pipe"> **Sandstone Kinesis Pipe**_
 
 ## Pipe Mechanics
 
@@ -26,4 +24,4 @@ Pipe Plugs, or painting pipes a different colour, can also stop pipes connecting
 
 **Usages**
 
-**Used to craft:** [[Sandstone FE Pipe]]
+**Used to craft:** [[Sandstone Transport Pipe]], [[Sandstone FE Pipe]]

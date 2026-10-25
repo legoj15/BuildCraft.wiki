@@ -1,6 +1,6 @@
 # Clay Transport Pipe
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/clay_item.png" width="64" height="64" align="right" alt="Clay Transport Pipe">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/clay_item.png" width="64" height="64" align="right" alt="Clay Transport Pipe">
 
 A Clay Transport Pipe is used to transport items from a pipe into a connecting pipes/inventories.
 
@@ -10,9 +10,11 @@ A Clay Transport Pipe is used to transport items from a pipe into a connecting p
 <tr><td align="center" width="40" height="40"><sub>Clay</sub></td><td align="center" width="40" height="40"><sub>Colorless Glass Blocks</sub></td><td align="center" width="40" height="40"><sub>Clay</sub></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/clay_item.png" width="40" height="40" alt="Clay Transport Pipe" title="Clay Transport Pipe"> **Clay Transport Pipe** ×8
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/clay_item.png" width="40" height="40" alt="Clay Transport Pipe" title="Clay Transport Pipe"> **Clay Transport Pipe** ×8
 
 <sub>Ingredients: [Clay](https://minecraft.wiki/w/Clay) · _Colorless Glass Blocks_ (any)</sub>
+
+_Recipe (buildcraftunofficial:hidden_shapeless) → <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/clay_item.png" width="40" height="40" alt="Clay Transport Pipe" title="Clay Transport Pipe"> **Clay Transport Pipe**_
 
 ## Pipe Mechanics
 

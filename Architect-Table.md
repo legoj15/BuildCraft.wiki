@@ -1,6 +1,6 @@
 # Architect Table
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/block/architect/back.png" width="64" height="64" align="right" alt="Architect Table">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/block/architect/back.png" width="64" height="64" align="right" alt="Architect Table">
 
 The Architect Table scans the contents of a Land Mark volume into a Blueprint or Template, producing a filled snapshot item that the [[Builder]] can reconstruct elsewhere.
 
@@ -13,12 +13,12 @@ Scanning starts as soon as any blueprint or template is inserted. Scanning runs 
 **Crafting**
 
 <table>
-<tr><td align="center" width="40" height="40"><sub>Black Dyes</sub></td><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/marker_volume.png" width="32" height="32" alt="Land Mark" title="Land Mark"></td><td align="center" width="40" height="40"><sub>Black Dyes</sub></td></tr>
+<tr><td align="center" width="40" height="40"><sub>Black Dyes</sub></td><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/marker_volume.png" width="32" height="32" alt="Land Mark" title="Land Mark"></td><td align="center" width="40" height="40"><sub>Black Dyes</sub></td></tr>
 <tr><td align="center" width="40" height="40"><sub>Yellow Dyes</sub></td><td align="center" width="40" height="40"><sub>Crafting Table</sub></td><td align="center" width="40" height="40"><sub>Yellow Dyes</sub></td></tr>
-<tr><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/gear_diamond.png" width="32" height="32" alt="Diamond Gear" title="Diamond Gear"></td><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/blueprint_clean.png" width="32" height="32" alt="Blueprint" title="Blueprint"></td><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/gear_diamond.png" width="32" height="32" alt="Diamond Gear" title="Diamond Gear"></td></tr>
+<tr><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/gear_diamond.png" width="32" height="32" alt="Diamond Gear" title="Diamond Gear"></td><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/blueprint_clean.png" width="32" height="32" alt="Blueprint" title="Blueprint"></td><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/gear_diamond.png" width="32" height="32" alt="Diamond Gear" title="Diamond Gear"></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/block/architect/back.png" width="40" height="40" alt="Architect Table" title="Architect Table"> **Architect Table**
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/block/architect/back.png" width="40" height="40" alt="Architect Table" title="Architect Table"> **Architect Table**
 
 <sub>Ingredients: _Black Dyes_ (any) · [[Land Mark]] · _Yellow Dyes_ (any) · [Crafting Table](https://minecraft.wiki/w/Crafting_Table) · [[Diamond Gear]] · [[Blueprint]]</sub>
 

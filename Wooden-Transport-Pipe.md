@@ -1,6 +1,6 @@
 # Wooden Transport Pipe
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/wood_item_clear.png" width="64" height="64" align="right" alt="Wooden Transport Pipe">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/wood_item_clear.png" width="64" height="64" align="right" alt="Wooden Transport Pipe">
 
 A Wooden Transport Pipe is used to extract items from an inventory when given power.
 
@@ -10,9 +10,13 @@ A Wooden Transport Pipe is used to extract items from an inventory when given po
 <tr><td align="center" width="40" height="40"><sub>Planks</sub></td><td align="center" width="40" height="40"><sub>Colorless Glass Blocks</sub></td><td align="center" width="40" height="40"><sub>Planks</sub></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/wood_item_clear.png" width="40" height="40" alt="Wooden Transport Pipe" title="Wooden Transport Pipe"> **Wooden Transport Pipe** ×8
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/wood_item_clear.png" width="40" height="40" alt="Wooden Transport Pipe" title="Wooden Transport Pipe"> **Wooden Transport Pipe** ×8
 
 <sub>Ingredients: _Planks_ (any) · _Colorless Glass Blocks_ (any)</sub>
+
+_Recipe (buildcraftunofficial:hidden_shapeless) → <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/wood_item_clear.png" width="40" height="40" alt="Wooden Transport Pipe" title="Wooden Transport Pipe"> **Wooden Transport Pipe**_
+
+_Recipe (buildcraftunofficial:hidden_shapeless) → <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/wood_item_clear.png" width="40" height="40" alt="Wooden Transport Pipe" title="Wooden Transport Pipe"> **Wooden Transport Pipe**_
 
 ## Pipe Mechanics
 
@@ -27,7 +31,7 @@ Using Pipe Plugs or painting pipes a different colour can stop pipes connecting.
 ## Powering
 
 It can receive power from any MJ power source such as: an engine, a power adaptor, or a pipe pulsar.
-
+[[Redstone Engine]]
 [[Pipe Power Adaptor]]
 [[Pipe Pulsar]] 
 For each pulse of power it receives, it will extract items from the adjacent inventory.

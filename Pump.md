@@ -1,6 +1,6 @@
 # Pump
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/block/pump/side.png" width="64" height="64" align="right" alt="Pump">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/block/pump/side.png" width="64" height="64" align="right" alt="Pump">
 
 The pump is a way to automatically pick up any fluid sources found directly below it and any sources connected to it.
 
@@ -17,12 +17,12 @@ Applying a redstone signal to the pump will stop the pump from pumping so be car
 
 <table>
 <tr><td align="center" width="40" height="40"><sub>Iron Ingots</sub></td><td align="center" width="40" height="40"><sub>Redstone Dusts</sub></td><td align="center" width="40" height="40"><sub>Iron Ingots</sub></td></tr>
-<tr><td align="center" width="40" height="40"><sub>Iron Ingots</sub></td><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/gear_iron.png" width="32" height="32" alt="Iron Gear" title="Iron Gear"></td><td align="center" width="40" height="40"><sub>Iron Ingots</sub></td></tr>
-<tr><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/block/tank/side.png" width="32" height="32" alt="Tank" title="Tank"></td><td align="center" width="40" height="40"><sub>Bucket</sub></td><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/block/tank/side.png" width="32" height="32" alt="Tank" title="Tank"></td></tr>
+<tr><td align="center" width="40" height="40"><sub>Iron Ingots</sub></td><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/gear_iron.png" width="32" height="32" alt="Iron Gear" title="Iron Gear"></td><td align="center" width="40" height="40"><sub>Iron Ingots</sub></td></tr>
+<tr><td align="center" width="40" height="40"><sub>Tanks</sub></td><td align="center" width="40" height="40"><sub>Bucket</sub></td><td align="center" width="40" height="40"><sub>Tanks</sub></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/block/pump/side.png" width="40" height="40" alt="Pump" title="Pump"> **Pump**
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/block/pump/side.png" width="40" height="40" alt="Pump" title="Pump"> **Pump**
 
-<sub>Ingredients: _Iron Ingots_ (any) · _Redstone Dusts_ (any) · [[Iron Gear]] · [[Tank]] · [Bucket](https://minecraft.wiki/w/Bucket)</sub>
+<sub>Ingredients: _Iron Ingots_ (any) · _Redstone Dusts_ (any) · [[Iron Gear]] · _Tanks_ (any) · [Bucket](https://minecraft.wiki/w/Bucket)</sub>
 
 **Used to craft:** [[Builder]]

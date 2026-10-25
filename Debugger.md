@@ -1,6 +1,6 @@
 # Debugger
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/debugger.png" width="64" height="64" align="right" alt="Debugger">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/debugger.png" width="64" height="64" align="right" alt="Debugger">
 
 ## Information
 

@@ -1,6 +1,6 @@
 # Pipe Wires
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/wire/orange.png" width="64" height="64" align="right" alt="Pipe Wires">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/wire/orange.png" width="64" height="64" align="right" alt="Pipe Wires">
 
 A Pipe Wire is a pipe pluggable system used to transmit signals indefinitely data along a pipe system.
 

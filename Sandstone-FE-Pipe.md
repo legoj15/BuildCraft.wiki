@@ -1,14 +1,14 @@
 # Sandstone FE Pipe
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/sandstone_rf.png" width="64" height="64" align="right" alt="Sandstone FE Pipe">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/sandstone_rf.png" width="64" height="64" align="right" alt="Sandstone FE Pipe">
 
 A Sandstone FE Pipe carries Forge Energy between pipes but never connects to an adjacent block or machine.
 
 **Recipe**
 
-**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/sandstone_power.png" width="24" height="24" alt="Sandstone Kinesis Pipe" title="Sandstone Kinesis Pipe"> [[Sandstone Kinesis Pipe]] + _Redstone Dusts_ (any)
+**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/sandstone_power.png" width="24" height="24" alt="Sandstone Kinesis Pipe" title="Sandstone Kinesis Pipe"> [[Sandstone Kinesis Pipe]] + _Redstone Dusts_ (any)
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/sandstone_rf.png" width="40" height="40" alt="Sandstone FE Pipe" title="Sandstone FE Pipe"> **Sandstone FE Pipe**
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/sandstone_rf.png" width="40" height="40" alt="Sandstone FE Pipe" title="Sandstone FE Pipe"> **Sandstone FE Pipe**
 
 ## Pipe Mechanics
 

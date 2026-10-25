@@ -1,6 +1,6 @@
 # Stirling Engine
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/block/engine/wood_side.png" width="64" height="64" align="right" alt="Stirling Engine">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/block/engine/wood_side.png" width="64" height="64" align="right" alt="Stirling Engine">
 
 The Stirling engine is a more powerful engine which uses furnace fuels to generate MJ. It produces a steady amount of power of 1 MJ/t.
 
@@ -11,14 +11,14 @@ A Stirling Engines are just as efficient as a regular furnace when it comes to p
 **Crafting**
 
 <table>
-<tr><td align="center" width="40" height="40"><sub>Normal Cobblestones</sub></td><td align="center" width="40" height="40"><sub>Normal Cobblestones</sub></td><td align="center" width="40" height="40"><sub>Normal Cobblestones</sub></td></tr>
+<tr><td align="center" width="40" height="40"><sub>Stone Tool Materials</sub></td><td align="center" width="40" height="40"><sub>Stone Tool Materials</sub></td><td align="center" width="40" height="40"><sub>Stone Tool Materials</sub></td></tr>
 <tr><td align="center" width="40" height="40"></td><td align="center" width="40" height="40"><sub>Colorless Glass Blocks</sub></td><td align="center" width="40" height="40"></td></tr>
-<tr><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/gear_stone.png" width="32" height="32" alt="Stone Gear" title="Stone Gear"></td><td align="center" width="40" height="40"><sub>Piston</sub></td><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/item/gear_stone.png" width="32" height="32" alt="Stone Gear" title="Stone Gear"></td></tr>
+<tr><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/gear_stone.png" width="32" height="32" alt="Stone Gear" title="Stone Gear"></td><td align="center" width="40" height="40"><sub>Piston</sub></td><td align="center" width="40" height="40"><img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/item/gear_stone.png" width="32" height="32" alt="Stone Gear" title="Stone Gear"></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/block/engine/wood_side.png" width="40" height="40" alt="Stirling Engine" title="Stirling Engine"> **Stirling Engine**
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/block/engine/wood_side.png" width="40" height="40" alt="Stirling Engine" title="Stirling Engine"> **Stirling Engine**
 
-<sub>Ingredients: _Normal Cobblestones_ (any) · _Colorless Glass Blocks_ (any) · [[Stone Gear]] · [Piston](https://minecraft.wiki/w/Piston)</sub>
+<sub>Ingredients: _Stone Tool Materials_ (any) · _Colorless Glass Blocks_ (any) · [[Stone Gear]] · [Piston](https://minecraft.wiki/w/Piston)</sub>
 
 ## Engine Mechanics
 

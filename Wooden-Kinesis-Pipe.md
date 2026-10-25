@@ -1,18 +1,16 @@
 # Wooden Kinesis Pipe
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/wood_power_clear.png" width="64" height="64" align="right" alt="Wooden Kinesis Pipe">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/wood_power_clear.png" width="64" height="64" align="right" alt="Wooden Kinesis Pipe">
 
 A Wooden Kinesis Pipe draws MJ power out of an adjacent power source and feeds it into a network of Kinesis Pipes.
 
 **Recipe**
 
-**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/wood_item_clear.png" width="24" height="24" alt="Wooden Transport Pipe" title="Wooden Transport Pipe"> [[Wooden Transport Pipe]] + _Redstone Dusts_ (any)
+**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/wood_item_clear.png" width="24" height="24" alt="Wooden Transport Pipe" title="Wooden Transport Pipe"> [[Wooden Transport Pipe]] + _Redstone Dusts_ (any)
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/wood_power_clear.png" width="40" height="40" alt="Wooden Kinesis Pipe" title="Wooden Kinesis Pipe"> **Wooden Kinesis Pipe**
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/wood_power_clear.png" width="40" height="40" alt="Wooden Kinesis Pipe" title="Wooden Kinesis Pipe"> **Wooden Kinesis Pipe**
 
-**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/wood_rf_clear.png" width="24" height="24" alt="Wooden FE Pipe" title="Wooden FE Pipe"> [[Wooden FE Pipe]]
-
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/wood_power_clear.png" width="40" height="40" alt="Wooden Kinesis Pipe" title="Wooden Kinesis Pipe"> **Wooden Kinesis Pipe**
+_Recipe (buildcraftunofficial:hidden_shapeless) → <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/wood_power_clear.png" width="40" height="40" alt="Wooden Kinesis Pipe" title="Wooden Kinesis Pipe"> **Wooden Kinesis Pipe**_
 
 ## Pipe Mechanics
 
@@ -30,4 +28,4 @@ A Pipe Adapter lets the carried power cross into a power-accepting transport or 
 
 **Usages**
 
-**Used to craft:** [[Wooden FE Pipe]]
+**Used to craft:** [[Wooden Transport Pipe]], [[Wooden FE Pipe]]

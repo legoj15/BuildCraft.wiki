@@ -1,6 +1,6 @@
 # Iron Transport Pipe
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/iron_item_clear.png" width="64" height="64" align="right" alt="Iron Transport Pipe">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/iron_item_clear.png" width="64" height="64" align="right" alt="Iron Transport Pipe">
 
 A Iron Transport Pipe is used to transport items from a pipe in one direction towards a connecting pipe/inventory.
 
@@ -10,9 +10,13 @@ A Iron Transport Pipe is used to transport items from a pipe in one direction to
 <tr><td align="center" width="40" height="40"><sub>Iron Ingots</sub></td><td align="center" width="40" height="40"><sub>Colorless Glass Blocks</sub></td><td align="center" width="40" height="40"><sub>Iron Ingots</sub></td></tr>
 </table>
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/iron_item_clear.png" width="40" height="40" alt="Iron Transport Pipe" title="Iron Transport Pipe"> **Iron Transport Pipe** ×8
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/iron_item_clear.png" width="40" height="40" alt="Iron Transport Pipe" title="Iron Transport Pipe"> **Iron Transport Pipe** ×8
 
 <sub>Ingredients: _Iron Ingots_ (any) · _Colorless Glass Blocks_ (any)</sub>
+
+_Recipe (buildcraftunofficial:hidden_shapeless) → <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/iron_item_clear.png" width="40" height="40" alt="Iron Transport Pipe" title="Iron Transport Pipe"> **Iron Transport Pipe**_
+
+_Recipe (buildcraftunofficial:hidden_shapeless) → <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/iron_item_clear.png" width="40" height="40" alt="Iron Transport Pipe" title="Iron Transport Pipe"> **Iron Transport Pipe**_
 
 ## Pipe Mechanics
 

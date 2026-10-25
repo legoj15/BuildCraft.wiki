@@ -1,18 +1,16 @@
 # Golden Kinesis Pipe
 
-<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/gold_power.png" width="64" height="64" align="right" alt="Golden Kinesis Pipe">
+<img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/gold_power.png" width="64" height="64" align="right" alt="Golden Kinesis Pipe">
 
 A Golden Kinesis Pipe carries MJ power onward through a network at a very high transfer rate.
 
 **Recipe**
 
-**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/gold_item.png" width="24" height="24" alt="Golden Transport Pipe" title="Golden Transport Pipe"> [[Golden Transport Pipe]] + _Redstone Dusts_ (any)
+**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/gold_item.png" width="24" height="24" alt="Golden Transport Pipe" title="Golden Transport Pipe"> [[Golden Transport Pipe]] + _Redstone Dusts_ (any)
 
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/gold_power.png" width="40" height="40" alt="Golden Kinesis Pipe" title="Golden Kinesis Pipe"> **Golden Kinesis Pipe**
+→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/gold_power.png" width="40" height="40" alt="Golden Kinesis Pipe" title="Golden Kinesis Pipe"> **Golden Kinesis Pipe**
 
-**Shapeless:** <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/gold_rf.png" width="24" height="24" alt="Golden FE Pipe" title="Golden FE Pipe"> [[Golden FE Pipe]]
-
-→ <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/26.1.x/src/main/resources/assets/buildcraftunofficial/textures/pipes/gold_power.png" width="40" height="40" alt="Golden Kinesis Pipe" title="Golden Kinesis Pipe"> **Golden Kinesis Pipe**
+_Recipe (buildcraftunofficial:hidden_shapeless) → <img src="https://raw.githubusercontent.com/legoj15/BuildCraft/main/src/main/resources/assets/buildcraftunofficial/textures/pipes/gold_power.png" width="40" height="40" alt="Golden Kinesis Pipe" title="Golden Kinesis Pipe"> **Golden Kinesis Pipe**_
 
 ## Pipe Mechanics
 
@@ -25,4 +23,4 @@ Pipe Plugs, or painting pipes a different colour, can stop pipes connecting.
 
 **Usages**
 
-**Used to craft:** [[Golden FE Pipe]]
+**Used to craft:** [[Golden Transport Pipe]], [[Golden FE Pipe]]
