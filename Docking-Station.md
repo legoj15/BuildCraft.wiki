@@ -15,23 +15,23 @@ On a kinesis (power) pipe the station charges a docked robot from the pipe's pow
 ## What the gate decides
 
 Charging needs no gate, but none of the item and fluid transfers above happen without a gate on the station's pipe saying so. The station actions are:
-[[Station Provide Items]]
-[[Station Accept Items]]
-[[Station Provide Fluids]]
-[[Station Accept Fluids]]
-[[Station Request Items]]
-[[Station Request Needed Items]]
-[[Station Forbid Robot]]
-[[Station Force Robot]]
+[[Provide Items]]
+[[Accept Items]]
+[[Provide Fluids]]
+[[Accept Fluids]]
+[[Request Items]]
+[[Request Needed Items]]
+[[Forbid Robot]]
+[[Force Robot]]
 Forbid Robot and Force Robot take a kind of robot as a parameter (click the slot with a programmed robot, or with an empty hand to cycle through the boards) and turn away, or reserve the station for, robots of that kind. Request Items asks passing Delivery robots for an item, like a one-slot [[Requester]]. The gate can also read the station's state:
 [[Robot In Station]]
 [[Station Linked]]
 [[Station Reserved]]
 [[Robot Sleep]]
 And the orders a home station gives its own robot are the robot actions:
-[[Robot Work In Area]]
-[[Robot Goto Station]]
-[[Robot Wake Up]]
+[[Work in Area]]
+[[Goto Station]]
+[[Wake Up]]
 [[Robot Filter]]
 [[Robot Filter Tool]]
 

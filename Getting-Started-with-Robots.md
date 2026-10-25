@@ -19,10 +19,10 @@ Recharging needs no gate: any station attached to a kinesis (power) pipe charges
 ## Giving orders
 
 Robots have no control screen. Every order is a gate action on a station's pipe, and the gate must actually be firing for the action to count, so the usual trick is a trigger that is always true, such as Redstone Signal Off with no redstone nearby.
-[[Robot Work In Area]]
+[[Work in Area]]
 Work in Area is the order most boards need: it names the zone the robot may work in. The zone comes from a **Map Location** set in the action's parameter slot, and only Quartz and Diamond gates have action parameter slots at all. Draw the zone with a paintbrush in the [[Zone Planner]] and copy it onto the Map Location there, or record a plain box with the Map Location directly.
-[[Station Provide Items]]
-[[Station Accept Items]]
+[[Provide Items]]
+[[Accept Items]]
 Provide Items lets robots take items out of the inventory behind the station, and Accept Items lets them hand cargo in. Taking only works through a **Wooden item pipe** whose extraction face points at the inventory; handing in works through any item pipe. The fluid actions work the same way for tanks, through a Wooden fluid pipe. Boards that need a tool (axes, pickaxes, hoes, swords, shears, shovels) look for a Provide Items station *inside their work zone*; a tool chest outside the zone is invisible to them unless a Load/Unload in Area action points at it.
 
 ## Keeping it running

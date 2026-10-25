@@ -11,5 +11,5 @@ The robot finds the nearest open request, reserves it, loads the requested item 
 ## See also
 
 [[Requester]]
-[[Station Request Items]]
+[[Request Items]]
 [[Getting Started with Robots]]

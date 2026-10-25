@@ -9,9 +9,9 @@ The Light Sensor is a pluggable used to detect the light level of the block in f
 This data allows the adjacent Gate to detect whether it is light or dark through the Bright and Dark triggers.
 These Bright and Dark triggers can be used to trigger an action through a Gate.
 
-[[Light High]]
+[[Light Bright]]
 
-[[Light Low]]
+[[Light Dark]]
 
 ## Pipe Connections
 
