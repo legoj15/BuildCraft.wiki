@@ -19,9 +19,12 @@ It moves up to 160 FE/t by default. Like the Wooden Transport Pipe, it will not 
 ## Powering
 
 An MJ Dynamo, or any Forge Energy generator from another mod, can feed a Wooden FE Pipe.
-[[MJ Dynamo]]
+
+- [[MJ Dynamo]]
+
 The network then delivers that energy to any FE-consuming machine, such as the FE Engine, which converts it back into MJ.
-[[FE Engine]]
+
+- [[FE Engine]]
 
 **Usages**
 

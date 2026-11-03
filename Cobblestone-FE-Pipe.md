@@ -15,7 +15,8 @@ A Cobblestone FE Pipe carries Forge Energy onward through a network at a low tra
 The Cobblestone FE Pipe is the cheapest conduit, carrying up to 40 FE/t by default - the lowest rate of any FE Pipe - so it is best kept to low-throughput runs.
 
 Forge Energy is fed into the network by a Wooden FE Pipe and delivered to any adjacent machine that consumes FE.
-[[Wooden FE Pipe]]
+
+- [[Wooden FE Pipe]]
 
 Cobblestone FE Pipes will not connect to Stone or Quartz FE Pipes.
 Pipe Plugs, or painting pipes a different colour, can also stop pipes connecting.

@@ -7,7 +7,7 @@ A Pipe Wire glows when its connected gate emits a signal, and stops glowing when
 
 Emitting a Pipe Signal is done on the Actions side of the gate. Select the color of pipe signal you wish to send, and when the gate is triggered, it will activate, causing the associated pipe wire color to glow.
 
-[[Pipe Wires]]
+- [[Pipe Wires]]
 
 ## As a Trigger
 

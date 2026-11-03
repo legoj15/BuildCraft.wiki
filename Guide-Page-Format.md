@@ -23,7 +23,8 @@ For example:
 ```
 
 will result in:
-[[JSON Instruction Format]]
+
+- [[JSON Instruction Format]]
 
 or:
 
@@ -32,7 +33,8 @@ or:
 ```
 
 will result in:
-[Iron Ingot](https://minecraft.wiki/w/Iron_Ingot)
+
+- [Iron Ingot](https://minecraft.wiki/w/Iron_Ingot)
 
 ### Chapters
 &lt;chapter/&gt; will create a "chapter heading", that's displayed in the chapter list as a coloured heading. It has one possible argument: "level", which must be an integer that's 0 or greater. Alternatively you can use multiple hash symbols (#) just like normal markdown format to create headings. The number of #'s (minus one) equals the level of the heading.

@@ -15,7 +15,8 @@ A Quartz FE Pipe carries Forge Energy onward through a network at a higher trans
 The Quartz FE Pipe carries up to 320 FE/t by default - enough for most mid-game machines.
 
 Forge Energy is fed into the network by a Wooden FE Pipe and delivered to any adjacent machine that consumes FE.
-[[Wooden FE Pipe]]
+
+- [[Wooden FE Pipe]]
 
 Quartz FE Pipes will not connect to Cobblestone or Stone FE Pipes.
 Pipe Plugs, or painting pipes a different colour, can also stop pipes connecting.

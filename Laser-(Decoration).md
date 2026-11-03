@@ -2,8 +2,8 @@
 
 A block that matches the aesthetic of the Advanced Crafting Table and Assembly Table. Serves no function; decorative only.
 
-[[Advanced Crafting Table]]
-[[Assembly Table]]
+- [[Advanced Crafting Table]]
+- [[Assembly Table]]
 
 **Crafting**
 

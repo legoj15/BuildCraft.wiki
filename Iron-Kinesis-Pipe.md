@@ -17,12 +17,14 @@ _Recipe (buildcraftunofficial:hidden_shapeless) → <img src="https://raw.github
 The Iron Kinesis Pipe carries up to 32 MJ/t by default and acts as a power limiter. Right-click it with a wrench to cycle the cap through seven steps - from the pipe's full rate, halving each time, down to nothing at all - so transfer can be choked back or stopped entirely.
 
 The current limit is shown on the pipe and confirmed in an on-screen message each time you change it. Power is fed into the network by a Wooden Kinesis Pipe.
-[[Wooden Kinesis Pipe]]
+
+- [[Wooden Kinesis Pipe]]
 
 ## Gate Control
 
 A gate placed on the pipe can set the same limit automatically with the Set Power Limit actions, swapping the cap in response to any trigger.
-[[Set Power Limit]]
+
+- [[Set Power Limit]]
 
 **Usages**
 

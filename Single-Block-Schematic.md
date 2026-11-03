@@ -7,11 +7,14 @@ Single Block Schematics are blueprints for a single block. It will capture all o
 ## Information
 
 With an empty schematic, interact with any block, and the block's information will be written to it. This can be used to place identical copies of that block by hand if you have enough resources in your inventory, or it can be used to replace existing blocks in a blueprint by using a Replacer with two difference single block schematics.
-[[Replacer]]
+
+- [[Replacer]]
+
 To wipe a single block schematic to use it for something else, crouch and interact with it.
 If you're looking for a way to copy entire structures exactly, or just their general shape, check out Blueprints and Templates.
-[[Blueprint]]
-[[Template]]
+
+- [[Blueprint]]
+- [[Template]]
 
 **Crafting**
 

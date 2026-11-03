@@ -15,7 +15,8 @@ A Stone FE Pipe carries Forge Energy onward through a network at a moderate tran
 The Stone FE Pipe is a basic conduit, carrying up to 80 FE/t by default - a step up from Cobblestone and a sensible choice for shorter runs.
 
 Forge Energy is fed into the network by a Wooden FE Pipe and delivered to any adjacent machine that consumes FE.
-[[Wooden FE Pipe]]
+
+- [[Wooden FE Pipe]]
 
 Stone FE Pipes will not connect to Cobblestone or Quartz FE Pipes.
 Pipe Plugs, or painting pipes a different colour, can also stop pipes connecting.

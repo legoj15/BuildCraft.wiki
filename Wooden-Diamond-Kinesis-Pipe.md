@@ -15,15 +15,17 @@ _Recipe (buildcraftunofficial:hidden_shapeless) → <img src="https://raw.github
 ## Pipe Mechanics
 
 The Wooden Diamond Kinesis Pipe works just like the Wooden Kinesis Pipe - it is the input that draws power out of an engine or other source and hands it to the network - but carries far more, up to 256 MJ/t by default.
-[[Wooden Kinesis Pipe]]
+
+- [[Wooden Kinesis Pipe]]
 
 Unlike the Wooden Diamond Transport Pipe there is nothing to filter, since power has no item types; the diamond simply raises the transfer rate. It will not connect to another wooden power pipe.
 
 ## Powering
 
 Any engine other than the Redstone Engine can feed it.
-[[Combustion Engine]]
-[[Pipe Power Adaptor]]
+
+- [[Combustion Engine]]
+- [[Pipe Power Adaptor]]
 
 **Usages**
 

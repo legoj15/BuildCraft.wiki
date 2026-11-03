@@ -21,10 +21,13 @@ It moves up to 16 MJ/t by default with very little loss along the way. Like the 
 ## Powering
 
 Any engine other than the Redstone Engine can feed a Wooden Kinesis Pipe.
-[[Stirling Engine]]
-[[Combustion Engine]]
+
+- [[Stirling Engine]]
+- [[Combustion Engine]]
+
 A Pipe Adapter lets the carried power cross into a power-accepting transport or fluid pipe at the far end.
-[[Pipe Power Adaptor]]
+
+- [[Pipe Power Adaptor]]
 
 **Usages**
 

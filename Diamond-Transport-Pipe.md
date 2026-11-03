@@ -26,7 +26,8 @@ Placing a items you want in a certain slots colour will allow you to filter whic
 Having multiple of the same items in a colour will allow you to add 'weight' to where you fluids will go.
 
 A List can be used in a filtering slots to give you expanded filtering options.
-[[List]] 
+
+- [[List]]
 
 ## Pipe Mechanics
 

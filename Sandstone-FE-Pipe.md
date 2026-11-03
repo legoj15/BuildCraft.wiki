@@ -17,7 +17,9 @@ The Sandstone FE Pipe carries up to 160 FE/t by default. Its special trait is th
 This lets an energy line run right past a block you do not want to feed, where any other FE Pipe would deliver power into it.
 
 Forge Energy is fed into the network by a Wooden FE Pipe.
-[[Wooden FE Pipe]]
+
+- [[Wooden FE Pipe]]
+
 Pipe Plugs, or painting pipes a different colour, can also stop pipes connecting.
 
 **Usages**

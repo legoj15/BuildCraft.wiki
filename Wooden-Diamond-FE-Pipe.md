@@ -13,14 +13,16 @@ A Wooden Diamond FE Pipe draws Forge Energy out of an adjacent source and feeds 
 ## Pipe Mechanics
 
 The Wooden Diamond FE Pipe works just like the Wooden FE Pipe - it is the input that draws Forge Energy out of a source and hands it to the network - but carries far more, up to 2,560 FE/t by default.
-[[Wooden FE Pipe]]
+
+- [[Wooden FE Pipe]]
 
 Forge Energy has no item types to filter, so the diamond simply raises the transfer rate over the Wooden FE Pipe. It will not connect to another wooden FE pipe.
 
 ## Powering
 
 An MJ Dynamo or any other Forge Energy source can feed it.
-[[MJ Dynamo]]
+
+- [[MJ Dynamo]]
 
 **Usages**
 

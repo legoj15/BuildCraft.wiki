@@ -17,7 +17,8 @@ _Recipe (buildcraftunofficial:hidden_shapeless) → <img src="https://raw.github
 The Golden Kinesis Pipe is the high-throughput power conduit, carrying up to 128 MJ/t by default. Use it for the trunk lines that feed your most demanding machines.
 
 Power is fed into the network by a Wooden Kinesis Pipe and delivered to any adjacent machine that consumes MJ.
-[[Wooden Kinesis Pipe]]
+
+- [[Wooden Kinesis Pipe]]
 
 Pipe Plugs, or painting pipes a different colour, can stop pipes connecting.
 

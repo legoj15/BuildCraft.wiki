@@ -19,7 +19,9 @@ The Sandstone Kinesis Pipe carries up to 16 MJ/t by default. Its special trait i
 This lets a power line run right past a block you do not want to feed, where any other Kinesis Pipe would deliver power into it.
 
 Power is fed into the network by a Wooden Kinesis Pipe.
-[[Wooden Kinesis Pipe]]
+
+- [[Wooden Kinesis Pipe]]
+
 Pipe Plugs, or painting pipes a different colour, can also stop pipes connecting.
 
 **Usages**

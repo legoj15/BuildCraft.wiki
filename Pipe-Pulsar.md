@@ -9,8 +9,8 @@ The Pipe Pulsar is a pluggable used to provide small amounts of power to power-a
 It can only be placed on a power-accepting pipe and can be right-clicked to be activated.
 The activation of a Pipe Pulsar can also be done with a Gate using Pulsar actions.
 
-[[Power Pulsar]]
-[[Single Power Pulse]]
+- [[Power Pulsar]]
+- [[Single Power Pulse]]
 
 ## Pipe Connections
 

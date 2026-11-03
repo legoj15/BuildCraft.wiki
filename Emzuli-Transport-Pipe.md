@@ -27,10 +27,11 @@ Placing items in the slots will allow you to what each filter extracts.
 The colours of the paintbrushes next to the slots will determine what colour they will be painted when extracted can can be changed by clicking on them.
 To select which of the four filters is extracted, It requires a gate placed on it with a coloured Extraction Preset action provided. I.e. Redstone signal - > Red Extraction Preset.
 
-[[Emzuli Extraction Presets]]
+- [[Emzuli Extraction Presets]]
 
 A List can be used in a filtering slots to give you expanded filtering options.
-[[List]] 
+
+- [[List]]
 
 ## Powering
 

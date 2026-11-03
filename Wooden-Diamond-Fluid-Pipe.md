@@ -30,9 +30,11 @@ Blocklist: Any fluid other than the fluid selected will be extracted.
 ## Powering
 
 It can receive power from any MJ power source such as: an engine, a power adaptor, or a pipe pulsar.
-[[Redstone Engine]]
-[[Pipe Power Adaptor]]
-[[Pipe Pulsar]] 
+
+- [[Redstone Engine]]
+- [[Pipe Power Adaptor]]
+- [[Pipe Pulsar]]
+
 For each pulse of  power it receives, it will extract from the adjacent tank.
 The more power a pulse has, the more fluids will be extracted per pulse.
 

@@ -6,7 +6,7 @@ Single Power Pulse is a gate action provided on any gate that also has a Pipe Pu
 
 When the action is activated, the Pipe Pulsar is activated for a short time and the pipe will receive enough power to complete one operation.
 
-[[Pipe Pulsar]]
+- [[Pipe Pulsar]]
 
 ## Directions
 

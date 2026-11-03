@@ -38,14 +38,17 @@ Blocklist: Any items other than the items selected will be extracted.
 Round robin: Extracts the items in the exact order selected in the above filter slots (from left to right)
 
 A List can be used in a filtering slots to give you expanded filtering options.
-[[List]] 
+
+- [[List]]
 
 ## Powering
 
 It can receive power from any MJ power source such as: an engine, a power adaptor, or a pipe pulsar.
-[[Redstone Engine]]
-[[Pipe Power Adaptor]]
-[[Pipe Pulsar]] 
+
+- [[Redstone Engine]]
+- [[Pipe Power Adaptor]]
+- [[Pipe Pulsar]]
+
 For each pulse of power it receives, it will extract items from the adjacent inventory.
 The more power a pulse has, the more items will be extracted per pulse.
 

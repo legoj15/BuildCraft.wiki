@@ -6,7 +6,7 @@ Power Pulsar is a gate action provided on any gate that also has a Pipe Pulsar a
 
 When the action is activated, the Pipe Pulsar is activated and the pipe will receive power.
 
-[[Pipe Pulsar]]
+- [[Pipe Pulsar]]
 
 ## Directions
 

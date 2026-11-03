@@ -33,9 +33,11 @@ Using Pipe Plugs or painting pipes a different colour can stop pipes connecting.
 ## Powering
 
 It can receive power from any MJ power source such as: an engine, a power adaptor, or a pipe pulsar.
-[[Redstone Engine]]
-[[Pipe Power Adaptor]]
-[[Pipe Pulsar]] 
+
+- [[Redstone Engine]]
+- [[Pipe Power Adaptor]]
+- [[Pipe Pulsar]]
+
 For each pulse of power it receives, it will use the power it received and attempt to break the block in front of it.
 The more power a pulse has, the more power will be used to break the block.
 
