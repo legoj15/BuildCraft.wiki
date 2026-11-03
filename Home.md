@@ -51,8 +51,9 @@ This Wiki directly mirrors the content within the mod's own in-game guide book (
 - **Boards:** [[Bomber Board]], [[Builder Board]], [[Butcher Board]], [[Carrier Board]], [[Delivery Board]], [[Empty Board]], [[Farmer Board]], [[Harvester Board]], [[Knight Board]], [[Leaf Cutter Board]], [[Lumberjack Board]], [[Miner Board]], [[Picker Board]], [[Planter Board]], [[Pump Board]], [[Shovelman Board]], [[Stripes Board]], [[Tank Board]]
 - **Docking Stations:** [[Accept Fluids]], [[Accept Items]], [[Docking Station]], [[Forbid Robot]], [[Force Robot]], [[Provide Fluids]], [[Provide Items]], [[Request Items]], [[Request Needed Items]], [[Requester]], [[Station Linked]], [[Station Reserved]]
 
-### Other Pages (1)
+### Other Pages (2)
 - [[Pipe Empty]]
+- [[Abandoned Quarries]]
 
 ### Configuration (2)
 - **Resource Pack:** [[Guide Page Format]], [[JSON Instruction Format]]

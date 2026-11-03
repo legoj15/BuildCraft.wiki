@@ -256,6 +256,7 @@
 
 **Other Pages**
 - [[Pipe Empty]]
+- [[Abandoned Quarries]]
 
 **Configuration**
 - [[Guide Page Format]]
